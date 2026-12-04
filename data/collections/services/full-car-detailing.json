@@ -1,0 +1,151 @@
+{
+  "id": "2583ffee-e168-4b1b-95a8-a19ec933bd57",
+  "title": "Full Car Detailing in Scottsdale",
+  "slug": "full-car-detailing",
+  "primaryKeyword": "full car detailing",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Showroom-Shine Finish?",
+      "buttonLink": "/contact",
+      "buttonText": "Book Your Detail",
+      "description": "Schedule your full car detailing appointment with Apex Finish Studio in Scottsdale today. Our team is standing by to restore your vehicle inside and out."
+    },
+    "faqs": [
+      {
+        "answer": "Most full car detailing appointments at our Scottsdale studio take between 4 and 8 hours depending on vehicle size, condition, and add-on services.",
+        "question": "How long does a full car detailing service take?"
+      },
+      {
+        "answer": "A standard wash cleans the surface. Full car detailing includes deep interior extraction, sanitization, paint decontamination, and protective finishing for a complete restoration.",
+        "question": "What's the difference between full car detailing and a standard wash?"
+      },
+      {
+        "answer": "We recommend full car detailing every 4 to 6 months to maintain appearance and protect your vehicle from Scottsdale's sun, dust, and heat.",
+        "question": "How often should I schedule full car detailing?"
+      },
+      {
+        "answer": "Yes. Many clients pair full car detailing with ceramic coating or PPF clear bra installation for maximum gloss and long-term paint protection.",
+        "question": "Can detailing be combined with ceramic coating or PPF?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Book Your Detail",
+      "headline": "Full Car Detailing in Scottsdale",
+      "subheadline": "Precision full car detailing for daily drivers, luxury vehicles, and exotics in Scottsdale. Every panel, seam, and surface restored to showroom condition."
+    },
+    "slots": {
+      "intro": "At Apex Finish Studio, our full car detailing service combines meticulous interior and exterior care into one comprehensive package. From deep-cleaning cabin surfaces to hand-finishing every panel, we deliver verified standards of quality that Scottsdale drivers trust.",
+      "whyDesc": "Our precision-driven team treats every vehicle like an exotic, with dedicated client care and transparent communication from drop-off to pickup.",
+      "whyTitle": "Why Scottsdale Chooses Apex Finish Studio",
+      "relatedDesc": "Pair your full car detailing service with paint correction, ceramic coating, or PPF clear bra installation for long-term protection and a flawless finish.",
+      "exteriorDesc": "Hand wash with pH-neutral products, decontamination, wheel and tire care, and a protective sealant for a lasting, glossy finish.",
+      "interiorDesc": "Deep extraction of carpets and upholstery, steam sanitization, leather conditioning, and precision cleaning of vents, seams, and trim.",
+      "processIntro": "Our full car detailing process follows a proven multi-stage workflow, ensuring no detail is overlooked from the first inspection to the final walkthrough.",
+      "relatedTitle": "Enhance Your Detail",
+      "exteriorTitle": "Exterior Detail",
+      "interiorTitle": "Interior Detail"
+    },
+    "features": [
+      {
+        "title": "Complete Interior & Exterior Coverage",
+        "description": "One comprehensive service covering cabin deep-cleaning, extraction, hand wash, decontamination, and protective finishing for every surface."
+      },
+      {
+        "title": "Verified Quality Standards",
+        "description": "Each vehicle passes a multi-point inspection and final walkthrough, ensuring our detailing standards are met before keys are returned."
+      },
+      {
+        "title": "Safe for Daily Drivers to Exotics",
+        "description": "pH-neutral products and paint-safe techniques tailored to daily drivers, luxury vehicles, and exotic finishes alike."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Clear communication, flexible scheduling, and personalized recommendations from our Scottsdale studio team at every step."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/a69b40d6e96d3185.png"
+  },
+  "featuredImageUrl": "/assets/cpt/a69b40d6e96d3185.png",
+  "seoMetadata": {
+    "h1": "Full Car Detailing in Scottsdale",
+    "firstH2": "Explore Full Car Detailing",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/full-car-detailing",
+        "name": "Full Car Detailing in Scottsdale",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover full car detailing with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call our team now.",
+        "serviceType": "full car detailing"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a full car detailing service take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most full car detailing appointments at our Scottsdale studio take between 4 and 8 hours depending on vehicle size, condition, and add-on services.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What's the difference between full car detailing and a standard wash?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A standard wash cleans the surface. Full car detailing includes deep interior extraction, sanitization, paint decontamination, and protective finishing for a complete restoration.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should I schedule full car detailing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We recommend full car detailing every 4 to 6 months to maintain appearance and protect your vehicle from Scottsdale's sun, dust, and heat.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can detailing be combined with ceramic coating or PPF?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Many clients pair full car detailing with ceramic coating or PPF clear bra installation for maximum gloss and long-term paint protection.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover full car detailing with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call our team now."
+      }
+    ],
+    "metaTitle": "Apex Finish Studio | Full Car Detailing (Overview) |...",
+    "keywordDensity": 9.09,
+    "primaryKeyword": "full car detailing",
+    "metaDescription": "Discover full car detailing with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call our team now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-04T03:36:07.335Z"
+}

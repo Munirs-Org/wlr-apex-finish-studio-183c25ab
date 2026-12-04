@@ -1,0 +1,147 @@
+{
+  "id": "f5994ad4-0014-41b1-b1b8-d8be01bd6610",
+  "title": "Exterior Detail in Scottsdale",
+  "slug": "exterior-detail",
+  "primaryKeyword": "exterior detail",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book Your Exterior Detail Today",
+      "buttonLink": "/contact",
+      "buttonText": "Request a Quote",
+      "description": "Give your paint the precision care it deserves. Request a quote from Apex Finish Studio and lock in your Scottsdale appointment."
+    },
+    "faqs": [
+      {
+        "answer": "Most exterior detail appointments take two to four hours depending on vehicle size and condition. Larger vehicles or heavily contaminated paint may require additional time, which we confirm before you book.",
+        "question": "How long does an exterior detail take?"
+      },
+      {
+        "answer": "A basic wash only removes loose dirt. Our exterior detail includes decontamination, clay treatment, wheel and trim detailing, and a protective sealant that actually preserves your paint rather than just cleaning it.",
+        "question": "How is an exterior detail different from a basic car wash?"
+      },
+      {
+        "answer": "An exterior detail improves gloss but won't remove clear coat defects. If your paint has swirl marks or oxidation, we recommend pairing it with our multi-stage paint correction service for a defect-free finish.",
+        "question": "Will an exterior detail remove swirl marks or scratches?"
+      },
+      {
+        "answer": "Given Scottsdale's intense sun and dusty conditions, we recommend an exterior detail every two to three months to maintain protection, gloss, and resale value year-round.",
+        "question": "How often should I get an exterior detail in Scottsdale?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Request a Quote",
+      "headline": "Exterior Detail in Scottsdale",
+      "subheadline": "A meticulous exterior detail that restores gloss, removes embedded grime, and locks in lasting shine. Precision care for daily drivers, luxury vehicles, and exotics in Scottsdale."
+    },
+    "slots": {
+      "intro": "Your vehicle's exterior endures relentless sun, highway film, and desert dust. Our exterior detail goes far beyond a quick wash, delivering a hand-finished, decontaminated, and protected surface that looks freshly polished every time you drive.",
+      "closingText": "Ready to see your paint at its absolute best? Our exterior detail service is the ideal starting point, and it pairs perfectly with ceramic coating or paint correction for next-level depth and protection.",
+      "benefitTitle": "Why Scottsdale Drivers Choose Us",
+      "processTitle": "Our Exterior Detail Process",
+      "benefitDescription": "We treat every panel with the same precision whether your vehicle rolls off a luxury lot or a dealership row in Scottsdale. Dedicated client care and verified standards are the foundation of every appointment.",
+      "processDescription": "Every exterior detail at Apex Finish Studio follows a verified, multi-stage method refined on everything from daily drivers to exotic paint. No shortcuts, no swirl marks—just a flawless finish."
+    },
+    "features": [
+      {
+        "title": "Two-Bucket Hand Wash",
+        "description": "Foam pre-soak and touchless rinse lift away grit before contact, followed by a swirl-safe two-bucket hand wash that protects your clear coat."
+      },
+      {
+        "title": "Full Decontamination",
+        "description": "Iron remover, tar elimination, and a clay bar treatment strip bonded contaminants that washing alone can't touch, leaving glass-smooth paint."
+      },
+      {
+        "title": "Wheels, Tires & Trim",
+        "description": "Deep cleaning of wheels, wheel wells, tires, and exterior trim, finished with dressing that restores a rich, like-new appearance."
+      },
+      {
+        "title": "Sealant & Gloss Enhancement",
+        "description": "A hand-applied paint sealant or spray ceramic boosts depth, water beading, and UV protection for months of durable, head-turning shine."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/08ed16db9e74083c.png"
+  },
+  "featuredImageUrl": "/assets/cpt/08ed16db9e74083c.png",
+  "seoMetadata": {
+    "h1": "Exterior Detail in Scottsdale",
+    "firstH2": "Explore Exterior Detail",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/exterior-detail",
+        "name": "Exterior Detail in Scottsdale",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover exterior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+        "serviceType": "exterior detail"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an exterior detail take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most exterior detail appointments take two to four hours depending on vehicle size and condition. Larger vehicles or heavily contaminated paint may require additional time, which we confirm before you book.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How is an exterior detail different from a basic car wash?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A basic wash only removes loose dirt. Our exterior detail includes decontamination, clay treatment, wheel and trim detailing, and a protective sealant that actually preserves your paint rather than just cleaning it.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will an exterior detail remove swirl marks or scratches?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "An exterior detail improves gloss but won't remove clear coat defects. If your paint has swirl marks or oxidation, we recommend pairing it with our multi-stage paint correction service for a defect-free finish.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should I get an exterior detail in Scottsdale?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Given Scottsdale's intense sun and dusty conditions, we recommend an exterior detail every two to three months to maintain protection, gloss, and resale value year-round.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover exterior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now."
+      }
+    ],
+    "metaTitle": "Exterior Detail | Apex Finish Studio Official Site |...",
+    "keywordDensity": 6.56,
+    "primaryKeyword": "exterior detail",
+    "metaDescription": "Discover exterior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-04T03:36:19.537Z"
+}

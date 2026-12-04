@@ -1,0 +1,62 @@
+{
+  "postTypeSlug": "services",
+  "routePrefix": "/services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-04T03:42:21.417Z",
+  "posts": [
+    {
+      "id": "32928281-1ae0-4042-bbff-d19728176dbf",
+      "title": "Interior Detail in Scottsdale",
+      "slug": "interior-detail",
+      "url": "/services/interior-detail",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/f6e9d4e164a05994.png",
+      "updatedAt": "2026-12-04T03:36:07.198Z"
+    },
+    {
+      "id": "f5994ad4-0014-41b1-b1b8-d8be01bd6610",
+      "title": "Exterior Detail in Scottsdale",
+      "slug": "exterior-detail",
+      "url": "/services/exterior-detail",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/08ed16db9e74083c.png",
+      "updatedAt": "2026-12-04T03:36:19.537Z"
+    },
+    {
+      "id": "2583ffee-e168-4b1b-95a8-a19ec933bd57",
+      "title": "Full Car Detailing in Scottsdale",
+      "slug": "full-car-detailing",
+      "url": "/services/full-car-detailing",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/a69b40d6e96d3185.png",
+      "updatedAt": "2026-12-04T03:36:07.335Z"
+    },
+    {
+      "id": "84d4953c-91b1-44ef-8450-2b1e736830a2",
+      "title": "PPF Clear Bra in Scottsdale",
+      "slug": "ppf-clear-bra",
+      "url": "/services/ppf-clear-bra",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/d34a74ff6a977792.png",
+      "updatedAt": "2026-12-04T03:38:18.043Z"
+    },
+    {
+      "id": "9a92ba49-0c42-4a23-93bd-9ade06034e4c",
+      "title": "Paint Correction in Scottsdale",
+      "slug": "paint-correction",
+      "url": "/services/paint-correction",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/2ada4f5443dac72e.png",
+      "updatedAt": "2026-12-04T03:38:08.461Z"
+    },
+    {
+      "id": "f048829d-5bfb-4f63-8b13-16d21190122a",
+      "title": "Ceramic Coating in Scottsdale",
+      "slug": "ceramic-coating",
+      "url": "/services/ceramic-coating",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/c5fd6f4e0e057e1f.png",
+      "updatedAt": "2026-12-04T03:38:28.726Z"
+    }
+  ]
+}

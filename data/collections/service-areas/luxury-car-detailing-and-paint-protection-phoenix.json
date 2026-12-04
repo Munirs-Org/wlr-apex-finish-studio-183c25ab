@@ -1,0 +1,145 @@
+{
+  "id": "425502f5-2f60-4b3d-af95-a58f145fc939",
+  "title": "Luxury Car Detailing & Paint Protection Phoenix: Luxury Car Detailing & Paint Protection in Phoenix\nPrimary",
+  "slug": "luxury-car-detailing-and-paint-protection-phoenix",
+  "primaryKeyword": "luxury car detailing & paint protection phoenix",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Protect Your Phoenix Vehicle With Apex Finish Studio",
+      "buttonLink": "/contact",
+      "buttonText": "Book Your Appointment",
+      "description": "Schedule your luxury car detailing and paint protection consultation today and see why Phoenix drivers trust Apex Finish Studio for showroom-level results."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Apex Finish Studio is based in Scottsdale, AZ and regularly serves Phoenix clients. Contact us to schedule your detailing or paint protection appointment.",
+        "question": "Do you serve customers in Phoenix?"
+      },
+      {
+        "answer": "Ceramic coating excels at UV and chemical resistance with easy maintenance, while PPF provides superior impact protection against rock chips. Many Phoenix clients combine both for maximum coverage.",
+        "question": "Which is better for Phoenix vehicles — ceramic coating or PPF?"
+      },
+      {
+        "answer": "Multi-stage paint correction typically takes one to three days depending on paint condition, with ceramic coating or PPF adding additional cure and installation time.",
+        "question": "How long does paint correction and coating take?"
+      },
+      {
+        "answer": "Absolutely. Our studio specializes in luxury vehicles and exotics, using controlled processes and premium products to protect high-value paintwork.",
+        "question": "Do you work on exotic and luxury vehicles?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Book Your Appointment",
+      "headline": "Luxury Car Detailing & Paint Protection Phoenix: Luxury Car Detailing & Paint Protection in Phoenix\nPrimary",
+      "subheadline": "Apex Finish Studio delivers precision luxury car detailing & paint protection phoenix drivers trust. From multi-stage paint correction to ceramic coating and PPF, your vehicle gets showroom-level care."
+    },
+    "slots": {
+      "intro": "At Apex Finish Studio, we bring Scottsdale-caliber precision to Phoenix vehicle owners who demand flawless results. Our studio specializes in interior detail, exterior detail, full car detailing, PPF clear bra installation, multi-stage paint correction, and ceramic coating for daily drivers, luxury vehicles, and exotics.",
+      "process": "Every Phoenix project begins with a comprehensive inspection and paint-depth measurement. We then decontaminate, correct, and protect — tailoring ceramic coating or PPF coverage to how and where you drive.",
+      "whyChoose": "Phoenix sun, dust, and highway grit are relentless on paint and interiors. Our climate-aware process protects your investment with verified products, controlled-environment application, and finishing standards reserved for exotic and luxury vehicles.",
+      "localExpertise": "Based in Scottsdale and proudly serving Phoenix, our team understands the unique demands of desert driving — from UV degradation to hard-water spotting — and builds protection packages that stand up to Arizona conditions."
+    },
+    "features": [
+      {
+        "title": "Multi-Stage Paint Correction",
+        "description": "We remove swirl marks, scratches, and oxidation with measured, multi-stage compounding and polishing for a mirror finish."
+      },
+      {
+        "title": "Ceramic Coating Protection",
+        "description": "Professional-grade ceramic coatings shield Phoenix vehicles from UV rays, hard water, and road grime with years of hydrophobic performance."
+      },
+      {
+        "title": "PPF Clear Bra Installation",
+        "description": "Self-healing paint protection film guards high-impact areas — hood, bumpers, mirrors — against rock chips and desert debris."
+      },
+      {
+        "title": "Full Interior & Exterior Detailing",
+        "description": "From deep interior restoration to hand-finished exterior detailing, we care for daily drivers, luxury vehicles, and exotics alike."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/bebe903618fae355.png"
+  },
+  "featuredImageUrl": "/assets/cpt/bebe903618fae355.png",
+  "seoMetadata": {
+    "h1": "Luxury Car Detailing & Paint Protection Phoenix: Luxury Car Detailing & Paint Protection in Phoenix\nPrimary",
+    "firstH2": "Explore Luxury Car Detailing & Paint Protection Phoenix",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/luxury-car-detailing-and-paint-protection-phoenix",
+        "name": "Luxury Car Detailing & Paint Protection Phoenix: Luxury Car Detailing & Paint Protection in Phoenix\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover luxury car detailing & paint protection phoenix with Apex Finish Studio. Offering verified quality and support in Scottsdale. Call us now.",
+        "serviceType": "luxury car detailing & paint protection phoenix"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you serve customers in Phoenix?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Apex Finish Studio is based in Scottsdale, AZ and regularly serves Phoenix clients. Contact us to schedule your detailing or paint protection appointment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which is better for Phoenix vehicles — ceramic coating or PPF?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Ceramic coating excels at UV and chemical resistance with easy maintenance, while PPF provides superior impact protection against rock chips. Many Phoenix clients combine both for maximum coverage.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does paint correction and coating take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Multi-stage paint correction typically takes one to three days depending on paint condition, with ceramic coating or PPF adding additional cure and installation time.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work on exotic and luxury vehicles?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Our studio specializes in luxury vehicles and exotics, using controlled processes and premium products to protect high-value paintwork.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover luxury car detailing & paint protection phoenix with Apex Finish Studio. Offering verified quality and support in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Luxury Car Detailing & Paint Protection Phoenix — HQ...",
+    "keywordDensity": 3.2,
+    "primaryKeyword": "luxury car detailing & paint protection phoenix",
+    "metaDescription": "Discover luxury car detailing & paint protection phoenix with Apex Finish Studio. Offering verified quality and support in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-04T03:42:17.048Z"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "32928281-1ae0-4042-bbff-d19728176dbf",
+  "title": "Interior Detail in Scottsdale",
+  "slug": "interior-detail",
+  "primaryKeyword": "interior detail",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Showroom-Fresh Interior?",
+      "buttonLink": "/contact",
+      "buttonText": "Request a Quote",
+      "description": "Book your interior detail with Apex Finish Studio today and experience verified standards and dedicated client care in Scottsdale."
+    },
+    "faqs": [
+      {
+        "answer": "We recommend an interior detail every 3 to 6 months for daily drivers. Vehicles with kids, pets, or frequent passengers benefit from more frequent service to keep surfaces protected and odors controlled.",
+        "question": "How often should I get an interior detail?"
+      },
+      {
+        "answer": "Yes. Our interior detail includes specialized pet hair removal tools and hot water extraction that lifts most stains and embedded hair from carpets and upholstery. Severe cases may require additional time, which we quote upfront.",
+        "question": "Can you remove pet hair and stubborn stains?"
+      },
+      {
+        "answer": "Absolutely. We use pH-balanced, material-specific cleaners and conditioners formulated for leather, Alcantara, vinyl, and premium trim, ensuring no damage, discoloration, or residue.",
+        "question": "Are your products safe for leather and sensitive materials?"
+      },
+      {
+        "answer": "Yes. Pair your interior detail with our exterior detail or full car detailing package for complete coverage. Bundled bookings receive priority scheduling at our Scottsdale studio.",
+        "question": "Do you offer interior detail combined with exterior services?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Request a Quote",
+      "headline": "Interior Detail in Scottsdale",
+      "subheadline": "Precision interior detail services that restore every surface inside your vehicle. Apex Finish Studio delivers showroom-level cabins for daily drivers, luxury vehicles, and exotics in Scottsdale."
+    },
+    "slots": {
+      "why_us_h3": "Why Choose Apex Finish Studio",
+      "pricing_h3": "Interior Detail Pricing",
+      "process_h3": "Our Interior Detail Process",
+      "duration_h3": "How Long Does an Interior Detail Take?",
+      "intro_paragraph": "Your vehicle's interior endures daily wear — spills, dust, UV exposure, and grime in every crevice. Our interior detail service at Apex Finish Studio goes far beyond a quick vacuum. We deep-clean and condition every surface, from leather seats and carpets to vents, trim, and glass, restoring a fresh, like-new cabin environment.",
+      "why_us_paragraph": "As Scottsdale's precision detailing studio, we hold every interior detail to verified standards of quality. Our trained technicians use pH-balanced, material-safe products and dedicated client care from booking to delivery — so your vehicle returns to you in better-than-new condition.",
+      "pricing_paragraph": "Interior detail pricing varies by vehicle size, condition, and material type. Daily drivers, luxury vehicles, and exotics each receive a tailored scope. Contact us for a fast, transparent quote with no hidden fees.",
+      "process_paragraph": "Every interior detail begins with a full inspection and removal of loose items. We then vacuum and extract carpets and upholstery, steam-clean and condition leather, detail vents and tight seams with precision brushes, and finish all plastics and trim with UV-protective dressings. Glass is cleaned streak-free inside and out.",
+      "duration_paragraph": "Most interior details are completed in 2 to 4 hours depending on vehicle size and soil level. Heavily soiled interiors or pet hair removal may require additional time, which we confirm before starting."
+    },
+    "features": [
+      {
+        "title": "Deep Extraction Cleaning",
+        "description": "Hot water extraction and agitation lift embedded dirt, stains, and odors from carpets, mats, and upholstery."
+      },
+      {
+        "title": "Leather Care & Conditioning",
+        "description": "Gentle cleaning followed by premium conditioners that restore suppleness and protect against cracking and UV damage."
+      },
+      {
+        "title": "Detail-Driven Surface Work",
+        "description": "Vents, seams, buttons, and crevices are cleaned with precision brushes and steam for a truly complete result."
+      },
+      {
+        "title": "UV-Protective Finishing",
+        "description": "All plastics and trim receive UV-inhibiting dressings that resist dust and protect against Scottsdale sun exposure."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/f6e9d4e164a05994.png"
+  },
+  "featuredImageUrl": "/assets/cpt/f6e9d4e164a05994.png",
+  "seoMetadata": {
+    "h1": "Interior Detail in Scottsdale",
+    "firstH2": "Explore Interior Detail",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/interior-detail",
+        "name": "Interior Detail in Scottsdale",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover interior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+        "serviceType": "interior detail"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should I get an interior detail?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We recommend an interior detail every 3 to 6 months for daily drivers. Vehicles with kids, pets, or frequent passengers benefit from more frequent service to keep surfaces protected and odors controlled.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you remove pet hair and stubborn stains?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our interior detail includes specialized pet hair removal tools and hot water extraction that lifts most stains and embedded hair from carpets and upholstery. Severe cases may require additional time, which we quote upfront.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are your products safe for leather and sensitive materials?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We use pH-balanced, material-specific cleaners and conditioners formulated for leather, Alcantara, vinyl, and premium trim, ensuring no damage, discoloration, or residue.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer interior detail combined with exterior services?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Pair your interior detail with our exterior detail or full car detailing package for complete coverage. Bundled bookings receive priority scheduling at our Scottsdale studio.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover interior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now."
+      }
+    ],
+    "metaTitle": "Interior Detail | Apex Finish Studio Official Site |...",
+    "keywordDensity": 5.83,
+    "primaryKeyword": "interior detail",
+    "metaDescription": "Discover interior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-04T03:36:07.198Z"
+}

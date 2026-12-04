@@ -1,0 +1,27 @@
+{
+  "luxury-car-detailing-and-paint-protection-scottsdale-az": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "luxury-car-detailing-and-paint-protection-scottsdale": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "luxury-car-detailing-and-paint-protection-az": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "luxury-car-detailing-and-paint-protection-paradise-valley": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  },
+  "luxury-car-detailing-and-paint-protection-phoenix": {
+    "postTypeSlug": "service-areas",
+    "singularName": "Service Area",
+    "templateName": "ServiceAreaTemplate"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": false,
+  "generatedAt": "2026-12-04T03:42:21.423Z",
+  "posts": [
+    {
+      "id": "7080cfd6-cf0d-48b9-9d78-c4fa6c53c87d",
+      "title": "Luxury Car Detailing & Paint Protection Scottsdale, Az: Luxury Car Detailing & Paint Protection in Scottsdale, AZ",
+      "slug": "luxury-car-detailing-and-paint-protection-scottsdale-az",
+      "url": "/luxury-car-detailing-and-paint-protection-scottsdale-az",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/c4bb919c545f6e05.png",
+      "updatedAt": "2026-12-04T03:41:00.133Z"
+    },
+    {
+      "id": "845de4f6-0020-45f9-aee4-791ec94810a5",
+      "title": "Luxury Car Detailing & Paint Protection Scottsdale: Luxury Car Detailing & Paint Protection in Scottsdale\nPrimary",
+      "slug": "luxury-car-detailing-and-paint-protection-scottsdale",
+      "url": "/luxury-car-detailing-and-paint-protection-scottsdale",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/1c380427d2948d20.png",
+      "updatedAt": "2026-12-04T03:41:13.448Z"
+    },
+    {
+      "id": "3c2fefe1-4c1e-4965-b540-9ff5bdbc5892",
+      "title": "Luxury Car Detailing & Paint Protection Az: Luxury Car Detailing & Paint Protection in Scottsdale, AZ",
+      "slug": "luxury-car-detailing-and-paint-protection-az",
+      "url": "/luxury-car-detailing-and-paint-protection-az",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/90e90e474609deb7.png",
+      "updatedAt": "2026-12-04T03:40:49.694Z"
+    },
+    {
+      "id": "571b7a5e-5651-4128-9790-2d1af78115c4",
+      "title": "Luxury Car Detailing & Paint Protection Paradise Valley: Luxury Car Detailing & Paint Protection in Paradise Valley",
+      "slug": "luxury-car-detailing-and-paint-protection-paradise-valley",
+      "url": "/luxury-car-detailing-and-paint-protection-paradise-valley",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/0511359413fbf7bf.png",
+      "updatedAt": "2026-12-04T03:41:55.009Z"
+    },
+    {
+      "id": "425502f5-2f60-4b3d-af95-a58f145fc939",
+      "title": "Luxury Car Detailing & Paint Protection Phoenix: Luxury Car Detailing & Paint Protection in Phoenix\nPrimary",
+      "slug": "luxury-car-detailing-and-paint-protection-phoenix",
+      "url": "/luxury-car-detailing-and-paint-protection-phoenix",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/bebe903618fae355.png",
+      "updatedAt": "2026-12-04T03:42:17.048Z"
+    }
+  ]
+}
