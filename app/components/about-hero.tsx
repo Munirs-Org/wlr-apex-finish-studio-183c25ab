@@ -17,19 +17,19 @@ export default function AboutHero() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/20 to-black/35"
+        className="absolute inset-0 bg-gradient-to-b from-[#0b0c0e]/80 via-[#0b0c0e]/55 to-[#0b0c0e]/85"
       />
       <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center gap-6 px-6 text-center">
-        <p className="text-xs uppercase tracking-[0.2em] text-neutral-400">
+        <p className="text-xs uppercase tracking-[0.2em] text-[#e0a32e]">
           Scottsdale, AZ
         </p>
         <h1
           id="about-hero-heading"
-          className="font-display text-4xl md:text-6xl tracking-tight text-primary-foreground max-w-3xl mx-auto"
+          className="font-display text-4xl md:text-6xl tracking-tight text-[#f2efe9] max-w-3xl mx-auto"
         >
           About Apex Finish Studio
         </h1>
-        <p className="text-base md:text-lg text-neutral-200 max-w-xl mx-auto">
+        <p className="text-base md:text-lg text-[#f2efe9]/90 max-w-xl mx-auto">
           A precision detailing studio serving Scottsdale, Paradise Valley, and
           Phoenix with paint correction, ceramic coating, PPF, and full car
           detailing.

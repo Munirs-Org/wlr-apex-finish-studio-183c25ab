@@ -25,12 +25,12 @@ export default function AboutEditorialSplit() {
 
           {/* Right two-column story copy with hairline column rule */}
           <div className="min-w-0 lg:col-span-7">
-            <p className="text-xs uppercase tracking-[0.2em] text-amber-400">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#e0a32e]">
               Our Story
             </p>
             <h2
               id="studio-story-heading"
-              className="mt-3 font-display text-3xl md:text-4xl tracking-tight text-primary-foreground"
+              className="mt-3 font-display text-3xl md:text-4xl tracking-tight text-[#f2efe9]"
             >
               About Apex Finish Studio Story
             </h2>
