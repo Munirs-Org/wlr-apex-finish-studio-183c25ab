@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "services",
+  "routePrefix": "/services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-05T01:31:59.002Z",
+  "posts": [
+    {
+      "id": "32928281-1ae0-4042-bbff-d19728176dbf",
+      "title": "Interior Detail",
+      "slug": "interior-detail",
+      "url": "/services/interior-detail",
+      "tags": [],
+      "excerpt": "Precision cabin care for daily drivers, luxury vehicles, and exotics. Every surface cleaned, conditioned, and protected to showroom standard.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detail.png",
+      "updatedAt": "2026-12-05T01:27:12.700Z"
+    },
+    {
+      "id": "f5994ad4-0014-41b1-b1b8-d8be01bd6610",
+      "title": "Exterior Detail",
+      "slug": "exterior-detail",
+      "url": "/services/exterior-detail",
+      "tags": [],
+      "excerpt": "Precision exterior detail work that restores gloss, clarity, and protection. Serving Scottsdale, Paradise Valley, and Phoenix with standards built for daily dri",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detail.png",
+      "updatedAt": "2026-12-05T01:27:11.959Z"
+    },
+    {
+      "id": "2583ffee-e168-4b1b-95a8-a19ec933bd57",
+      "title": "Full Car Detailing",
+      "slug": "full-car-detailing",
+      "url": "/services/full-car-detailing",
+      "tags": [],
+      "excerpt": "Complete interior and exterior restoration for daily drivers, luxury vehicles, and exotics. Precision work, verified standards, and dedicated client care from s",
+      "featuredImageUrl": "/assets/cpt/services-full-car-detailing.png",
+      "updatedAt": "2026-12-05T01:27:12.343Z"
+    },
+    {
+      "id": "84d4953c-91b1-44ef-8450-2b1e736830a2",
+      "title": "PPF Clear Bra",
+      "slug": "ppf-clear-bra",
+      "url": "/services/ppf-clear-bra",
+      "tags": [],
+      "excerpt": "Invisible paint protection, engineered and installed by hand in Scottsdale. Shield your daily driver, luxury vehicle, or exotic from rock chips, scratches, and ",
+      "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.png",
+      "updatedAt": "2026-12-05T01:27:34.750Z"
+    },
+    {
+      "id": "9a92ba49-0c42-4a23-93bd-9ade06034e4c",
+      "title": "Paint Correction",
+      "slug": "paint-correction",
+      "url": "/services/paint-correction",
+      "tags": [],
+      "excerpt": "Multi-stage paint correction that removes swirls, scratches, and oxidation for a mirror-gloss finish. Serving Scottsdale, Paradise Valley, and Phoenix with prec",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.png",
+      "updatedAt": "2026-12-05T01:27:40.576Z"
+    },
+    {
+      "id": "f048829d-5bfb-4f63-8b13-16d21190122a",
+      "title": "Ceramic Coating",
+      "slug": "ceramic-coating",
+      "url": "/services/ceramic-coating",
+      "tags": [],
+      "excerpt": "Professional ceramic coating that locks in a deep, glossy finish and shields your paint from the elements. Trusted by daily drivers, luxury vehicles, and exotic",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.png",
+      "updatedAt": "2026-12-05T01:27:44.400Z"
+    }
+  ]
+}

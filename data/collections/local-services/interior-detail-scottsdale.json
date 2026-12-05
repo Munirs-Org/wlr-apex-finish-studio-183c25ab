@@ -1,0 +1,191 @@
+{
+  "id": "06c9dfe2-251a-4907-b885-74941dc4c1e3",
+  "title": "Interior Detail in Scottsdale\nPrimary",
+  "slug": "interior-detail-scottsdale",
+  "primaryKeyword": "interior detail in scottsdale",
+  "categoryId": "1dcfba3f-db88-45a1-b554-c806e429f173",
+  "tags": [
+    "scottsdale",
+    "interior-detail"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your Interior Detail in Scottsdale",
+      "buttonLink": "/contact?service=Interior%20Detail%20in%20Scottsdale%0APrimary",
+      "buttonText": "Request a Quote",
+      "description": "Call Apex Finish Studio today or request a quote online and give your cabin the precision care it deserves."
+    },
+    "faqs": [
+      {
+        "answer": "Most interior details at our Scottsdale studio take 2 to 4 hours depending on vehicle size and condition. Exotics and heavily soiled interiors may require additional time.",
+        "question": "How long does an interior detail take?"
+      },
+      {
+        "answer": "Service includes vacuuming, carpet and upholstery extraction, leather cleaning and conditioning, vent and crevice detailing, interior glass, and odor treatment.",
+        "question": "What does the interior detail include?"
+      },
+      {
+        "answer": "Simply remove personal belongings. Our team handles everything else, including trash removal and pre-treatment of stains.",
+        "question": "Do I need to prepare my vehicle before the appointment?"
+      },
+      {
+        "answer": "Call Apex Finish Studio or use our contact page to request a quote. We recommend booking ahead, as appointment slots fill quickly.",
+        "question": "How do I book interior detail in Scottsdale?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Interior%20Detail%20in%20Scottsdale%0APrimary",
+      "ctaText": "Request a Quote",
+      "headline": "Interior Detail in Scottsdale\nPrimary",
+      "subheadline": "Precision interior detailing for daily drivers, luxury vehicles, and exotics in Scottsdale. Every surface cleaned, conditioned, and protected to showroom standard."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "whyChooseUs": "Scottsdale clients choose Apex Finish Studio for precision, consistency, and care. We document our process, use premium products safe for exotic interiors, and treat every cabin like a collector's car.",
+      "sectionIntro": "Every interior detail in Scottsdale is performed by trained technicians using pH-balanced cleaners, soft brushes, and steam where appropriate. We tailor the process to your vehicle's materials, from delicate leather to performance fabrics.",
+      "ctaBannerText": "Ready for a refreshed cabin? Call Apex Finish Studio or request a quote online to book your interior detail in Scottsdale.",
+      "serviceAreaText": "Our studio proudly serves Scottsdale and nearby communities including Paradise Valley, Tempe, and Phoenix. Schedule in-studio service and enjoy a spotless cabin the same day."
+    },
+    "excerpt": "Precision interior detailing for daily drivers, luxury vehicles, and exotics in Scottsdale. Every surface cleaned, conditioned, and protected to showroom standa",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Inspection",
+          "stepNumber": 1,
+          "description": "Call or request a quote online. We review your vehicle's interior condition, materials, and any problem areas to scope the service."
+        },
+        {
+          "title": "Deep Clean & Treatment",
+          "stepNumber": 2,
+          "description": "Our technicians vacuum, extract, steam, and hand-detail every surface, then clean and condition leather, trim, and glass."
+        },
+        {
+          "title": "Final Review & Pickup",
+          "stepNumber": 3,
+          "description": "We walk you through the finished cabin, share care tips, and schedule your next maintenance detail if desired."
+        }
+      ],
+      "headline": "How Your Interior Detail Works"
+    },
+    "features": [
+      {
+        "title": "Deep Carpet & Upholstery Extraction",
+        "description": "Hot water extraction lifts embedded dirt, stains, and odors from carpets, mats, and fabric seats for a like-new finish."
+      },
+      {
+        "title": "Leather Cleaning & Conditioning",
+        "description": "Gentle cleansers remove soils and body oils, followed by a conditioning treatment that keeps leather supple and protected."
+      },
+      {
+        "title": "Detail-First Touchpoints",
+        "description": "Vents, seams, buttons, screens, and crevices are hand-detailed with soft brushes and steam for a truly complete clean."
+      },
+      {
+        "title": "Streak-Free Glass & Odor Control",
+        "description": "All interior glass polished clear, plus odor-neutralizing treatment so your cabin smells fresh, not masked."
+      }
+    ],
+    "overview": [
+      "Apex Finish Studio delivers interior detail in Scottsdale with a meticulous, surface-by-surface process. We deep clean carpets, seats, and floor mats, treat leather and trim, clear vents and crevices, and finish glass streak-free. The result is a cabin that looks, feels, and smells refreshed.",
+      "Our Scottsdale studio serves daily drivers, luxury vehicles, and exotics with the same verified standards. Whether you need routine upkeep or a full reset after desert dust, spills, or daily wear, our interior detail restores comfort and protects your investment."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-interior-detail.png",
+    "relatedLinks": [
+      {
+        "label": "All Interior Detail Details",
+        "href": "/services/interior-detail",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Scottsdale, AZ",
+        "href": "/service-areas/scottsdale-az",
+        "kind": "service_area"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-interior-detail.png",
+  "seoMetadata": {
+    "h1": "Interior Detail in Scottsdale\nPrimary",
+    "firstH2": "Explore Interior Detail In Scottsdale",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/local-services/interior-detail-scottsdale",
+        "name": "Interior Detail in Scottsdale\nPrimary",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover interior detail in scottsdale with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+        "serviceType": "interior detail in scottsdale"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an interior detail take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most interior details at our Scottsdale studio take 2 to 4 hours depending on vehicle size and condition. Exotics and heavily soiled interiors may require additional time.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What does the interior detail include?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Service includes vacuuming, carpet and upholstery extraction, leather cleaning and conditioning, vent and crevice detailing, interior glass, and odor treatment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to prepare my vehicle before the appointment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply remove personal belongings. Our team handles everything else, including trash removal and pre-treatment of stains.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book interior detail in Scottsdale?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call Apex Finish Studio or use our contact page to request a quote. We recommend booking ahead, as appointment slots fill quickly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover interior detail in scottsdale with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Interior Detail In Scottsdale | Apex Finish Studio |...",
+    "keywordDensity": 4.31,
+    "primaryKeyword": "interior detail in scottsdale",
+    "metaDescription": "Discover interior detail in scottsdale with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-05T01:30:22.764Z"
+}

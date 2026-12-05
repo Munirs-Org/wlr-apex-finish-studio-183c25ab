@@ -1,0 +1,195 @@
+{
+  "id": "9a92ba49-0c42-4a23-93bd-9ade06034e4c",
+  "title": "Paint Correction",
+  "slug": "paint-correction",
+  "primaryKeyword": "paint correction",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Restore Your Paint's True Depth",
+      "buttonLink": "/contact?service=Paint%20Correction",
+      "buttonText": "Request a Quote",
+      "description": "Request a quote today and see what professional paint correction from Apex Finish Studio can do for your vehicle."
+    },
+    "faqs": [
+      {
+        "answer": "A single-stage enhancement may take a full day, while multi-stage correction on larger or heavily neglected vehicles typically takes two to four days. We confirm timing at your assessment.",
+        "question": "How long does paint correction take?"
+      },
+      {
+        "answer": "Correction removes defects within the clear coat, such as swirls, light scratches, and oxidation. Scratches through the clear coat into base paint require touch-up or refinishing instead.",
+        "question": "Will paint correction remove every scratch?"
+      },
+      {
+        "answer": "Simply bring the vehicle as is. We handle washing, decontamination, and clay treatment in-house as part of the correction process.",
+        "question": "How should I prepare my vehicle for correction?"
+      },
+      {
+        "answer": "Request a quote or call our Scottsdale studio. We serve clients in Scottsdale, Paradise Valley, and Phoenix and will schedule an assessment that fits your calendar.",
+        "question": "How do I book paint correction?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Paint%20Correction",
+      "ctaText": "Request a Quote",
+      "headline": "Paint Correction",
+      "subheadline": "Multi-stage paint correction that removes swirls, scratches, and oxidation for a mirror-gloss finish. Serving Scottsdale, Paradise Valley, and Phoenix with precision detailing for daily drivers, luxury vehicles, and exotics."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "why_heading": "Why Choose Apex Finish Studio",
+      "why_description": "We combine paint depth gauges, dedicated correction lighting, and years of hands-on experience so every correction is measured, verified, and finished to exacting standards.",
+      "coverage_heading": "Serving Scottsdale, Paradise Valley & Phoenix",
+      "services_heading": "Precision Paint Correction Services",
+      "coverage_description": "Our Scottsdale studio serves clients throughout Paradise Valley and Phoenix with convenient scheduling and concierge-level service for every correction project.",
+      "services_description": "From single-stage gloss enhancement to full multi-stage defect removal, our correction packages restore depth and clarity to every panel without compromising clear coat integrity."
+    },
+    "excerpt": "Multi-stage paint correction that removes swirls, scratches, and oxidation for a mirror-gloss finish. Serving Scottsdale, Paradise Valley, and Phoenix with prec",
+    "process": {
+      "steps": [
+        {
+          "title": "Paint Assessment",
+          "stepNumber": 1,
+          "description": "We evaluate your vehicle under dedicated lighting, measure paint depth, and map defects to determine the correction level your finish needs."
+        },
+        {
+          "title": "Multi-Stage Correction",
+          "stepNumber": 2,
+          "description": "Our technicians perform decontamination, compounding, and refining passes to eliminate swirls, scratches, and oxidation panel by panel."
+        },
+        {
+          "title": "Final Inspection & Protection",
+          "stepNumber": 3,
+          "description": "We verify every corrected surface under bright light, then walk you through coating or film options to lock in the restored finish."
+        }
+      ],
+      "headline": "How Our Paint Correction Process Works"
+    },
+    "features": [
+      {
+        "title": "Multi-Stage Machine Polishing",
+        "description": "Cutting, refining, and finishing passes tailored to your paint's condition, removing swirls, scratches, and haze while preserving clear coat."
+      },
+      {
+        "title": "Paint Depth Measurement",
+        "description": "Every panel is gauged and mapped before polishing so correction levels are matched to safe paint thickness limits."
+      },
+      {
+        "title": "Inspection-Ready Finish",
+        "description": "Correction work is verified under specialized lighting so defects are truly removed, not just masked with fillers or glazes."
+      },
+      {
+        "title": "Protection Pairing",
+        "description": "Completed correction is the perfect foundation for ceramic coating or PPF clear bra installation for long-lasting gloss."
+      }
+    ],
+    "overview": [
+      "Paint correction at Apex Finish Studio is a multi-stage machine polishing process that removes swirl marks, light scratches, oxidation, and holograms from your vehicle's clear coat. Our technicians measure paint thickness and inspect every panel under specialized lighting before refining the finish to a deep, defect-free gloss.",
+      "This service is ideal for daily drivers, luxury vehicles, and exotics across Scottsdale, Paradise Valley, and Phoenix that show wash marring, sun fading, or orbital buffer trails. Clients walk away with dramatically restored clarity, sharper reflections, and paint ready for ceramic coating or PPF protection."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-paint-correction.png",
+    "relatedLinks": [
+      {
+        "label": "Paint Correction in Scottsdale\nPrimary",
+        "href": "/local-services/paint-correction-scottsdale",
+        "kind": "local_service"
+      },
+      {
+        "label": "Paint Correction in Paradise Valley",
+        "href": "/local-services/paint-correction-paradise-valley",
+        "kind": "local_service"
+      },
+      {
+        "label": "Paint Correction in Phoenix\nPrimary",
+        "href": "/local-services/paint-correction-phoenix",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-paint-correction.png",
+  "seoMetadata": {
+    "h1": "Paint Correction",
+    "firstH2": "Explore Paint Correction",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/paint-correction",
+        "name": "Paint Correction",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover paint correction with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Inquire online now.",
+        "serviceType": "paint correction"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does paint correction take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A single-stage enhancement may take a full day, while multi-stage correction on larger or heavily neglected vehicles typically takes two to four days. We confirm timing at your assessment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will paint correction remove every scratch?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Correction removes defects within the clear coat, such as swirls, light scratches, and oxidation. Scratches through the clear coat into base paint require touch-up or refinishing instead.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare my vehicle for correction?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply bring the vehicle as is. We handle washing, decontamination, and clay treatment in-house as part of the correction process.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book paint correction?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Request a quote or call our Scottsdale studio. We serve clients in Scottsdale, Paradise Valley, and Phoenix and will schedule an assessment that fits your calendar.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover paint correction with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Inquire online now."
+      }
+    ],
+    "metaTitle": "Paint Correction by Apex Finish Studio - Solutions |...",
+    "keywordDensity": 3.61,
+    "primaryKeyword": "paint correction",
+    "metaDescription": "Discover paint correction with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Inquire online now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-05T01:27:40.576Z"
+}

@@ -1,0 +1,193 @@
+{
+  "id": "f048829d-5bfb-4f63-8b13-16d21190122a",
+  "title": "Ceramic Coating",
+  "slug": "ceramic-coating",
+  "primaryKeyword": "ceramic coating",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Protect Your Finish With Ceramic Coating",
+      "buttonLink": "/contact?service=Ceramic%20Coating",
+      "buttonText": "Request a Quote",
+      "description": "Schedule your ceramic coating consultation with Apex Finish Studio and give your vehicle lasting gloss and protection. Serving Scottsdale, Paradise Valley, and Phoenix."
+    },
+    "faqs": [
+      {
+        "answer": "Most ceramic coating services take one to three days depending on paint condition and whether multi-stage paint correction is included. Exotics and show vehicles may require additional time for full curing and inspection.",
+        "question": "How long does ceramic coating take to apply?"
+      },
+      {
+        "answer": "Simply bring the vehicle in as-is. We handle the full decontamination wash, clay bar treatment, and paint correction in-house, so no special preparation is needed on your end.",
+        "question": "How should I prepare my vehicle for ceramic coating?"
+      },
+      {
+        "answer": "With proper maintenance, a professionally applied ceramic coating can protect and enhance your finish for several years. We provide aftercare guidance and maintenance wash recommendations to maximize longevity.",
+        "question": "How long does a ceramic coating last?"
+      },
+      {
+        "answer": "Request a quote through our contact page or call our Scottsdale studio directly. We serve clients across Scottsdale, Paradise Valley, and Phoenix and will schedule your inspection and application at a time that works for you.",
+        "question": "How do I book ceramic coating at Apex Finish Studio?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Ceramic%20Coating",
+      "ctaText": "Request a Quote",
+      "headline": "Ceramic Coating",
+      "subheadline": "Professional ceramic coating that locks in a deep, glossy finish and shields your paint from the elements. Trusted by daily drivers, luxury vehicles, and exotics across Scottsdale, Paradise Valley, and Phoenix."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "whyChooseUs": "Apex Finish Studio is a precision detailing studio in Scottsdale, AZ trusted for exacting standards, controlled-environment application, and dedicated client care from first inspection through final delivery.",
+      "sectionIntro": "Our ceramic coating service pairs precision surface preparation with premium coating chemistry, delivering a hardened, glass-like barrier that amplifies gloss and repels water, dirt, and contaminants.",
+      "serviceAreasText": "We proudly provide ceramic coating for clients throughout Scottsdale, AZ, Paradise Valley, AZ, and Phoenix, AZ, with pickup and drop-off options available for qualifying vehicles.",
+      "relatedServicesText": "Pair your ceramic coating with multi-stage paint correction, PPF clear bra installation, or a full car detailing package for complete, layered protection."
+    },
+    "excerpt": "Professional ceramic coating that locks in a deep, glossy finish and shields your paint from the elements. Trusted by daily drivers, luxury vehicles, and exotic",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Inspection",
+          "stepNumber": 1,
+          "description": "We assess your vehicle's paint condition, discuss your goals, and recommend the right coating package for your daily driver, luxury vehicle, or exotic."
+        },
+        {
+          "title": "Prep & Paint Correction",
+          "stepNumber": 2,
+          "description": "Your vehicle receives a full decontamination wash, clay treatment, and multi-stage machine polishing to create a flawless, defect-free surface."
+        },
+        {
+          "title": "Coating Application & Delivery",
+          "stepNumber": 3,
+          "description": "The ceramic coating is applied panel by panel in our controlled studio, cured, quality inspected, and returned with care instructions for lasting results."
+        }
+      ],
+      "headline": "How Our Ceramic Coating Process Works"
+    },
+    "features": [
+      {
+        "title": "Multi-Stage Paint Correction Prep",
+        "description": "Every ceramic coating application begins with full decontamination and machine polishing to remove swirls and defects, ensuring the coating locks in a perfect finish."
+      },
+      {
+        "title": "Hydrophobic, High-Gloss Protection",
+        "description": "The cured coating creates a slick, water-repelling surface that resists UV damage, water spotting, and chemical etching while deepening paint clarity."
+      },
+      {
+        "title": "Certified Application Environment",
+        "description": "Coatings are applied in our controlled Scottsdale studio with precise panel-by-panel inspection, curing, and quality checks for uniform coverage."
+      },
+      {
+        "title": "Tailored Coating Packages",
+        "description": "Choose protection levels and coverage options suited to daily drivers, luxury vehicles, and exotics, including wheels, glass, and trim add-ons."
+      }
+    ],
+    "overview": [
+      "Ceramic coating is a professional-grade liquid polymer applied to your vehicle's paint, bonding at the molecular level to create a durable, hydrophobic layer of protection. At Apex Finish Studio, every coating package begins with meticulous decontamination and multi-stage paint correction, so the finish beneath the coating is flawless before it is sealed.",
+      "This service is ideal for owners of daily drivers, luxury vehicles, and exotics who want long-lasting gloss, easier washing, and defense against UV rays, bird droppings, water spots, and road grime. Clients across Scottsdale, Paradise Valley, and Phoenix can expect a showroom-depth shine that stays protected for years, not months."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-ceramic-coating.png",
+    "relatedLinks": [
+      {
+        "label": "Ceramic Coating in Scottsdale\nPrimary",
+        "href": "/local-services/ceramic-coating-scottsdale",
+        "kind": "local_service"
+      },
+      {
+        "label": "Ceramic Coating in Paradise Valley",
+        "href": "/local-services/ceramic-coating-paradise-valley",
+        "kind": "local_service"
+      },
+      {
+        "label": "Ceramic Coating in Phoenix\nPrimary",
+        "href": "/local-services/ceramic-coating-phoenix",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-ceramic-coating.png",
+  "seoMetadata": {
+    "h1": "Ceramic Coating",
+    "firstH2": "Explore Ceramic Coating",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/ceramic-coating",
+        "name": "Ceramic Coating",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover ceramic coating with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+        "serviceType": "ceramic coating"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does ceramic coating take to apply?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most ceramic coating services take one to three days depending on paint condition and whether multi-stage paint correction is included. Exotics and show vehicles may require additional time for full curing and inspection.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare my vehicle for ceramic coating?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply bring the vehicle in as-is. We handle the full decontamination wash, clay bar treatment, and paint correction in-house, so no special preparation is needed on your end.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does a ceramic coating last?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "With proper maintenance, a professionally applied ceramic coating can protect and enhance your finish for several years. We provide aftercare guidance and maintenance wash recommendations to maximize longevity.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book ceramic coating at Apex Finish Studio?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Request a quote through our contact page or call our Scottsdale studio directly. We serve clients across Scottsdale, Paradise Valley, and Phoenix and will schedule your inspection and application at a time that works for you.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover ceramic coating with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now."
+      }
+    ],
+    "metaTitle": "Ceramic Coating | Apex Finish Studio Official Site |...",
+    "keywordDensity": 5.58,
+    "primaryKeyword": "ceramic coating",
+    "metaDescription": "Discover ceramic coating with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-05T01:27:44.400Z"
+}

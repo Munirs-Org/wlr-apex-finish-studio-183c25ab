@@ -1,0 +1,194 @@
+{
+  "id": "84d4953c-91b1-44ef-8450-2b1e736830a2",
+  "title": "PPF Clear Bra",
+  "slug": "ppf-clear-bra",
+  "primaryKeyword": "ppf clear bra",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Protect Your Paint Before the Road Does",
+      "buttonLink": "/contact?service=PPF%20Clear%20Bra",
+      "buttonText": "Request a Quote",
+      "description": "Get a tailored ppf clear bra quote from Apex Finish Studio and lock in flawless, long-term protection for your vehicle."
+    },
+    "faqs": [
+      {
+        "answer": "Most full-front installations are completed in one to two days, while full-body wraps may require three to five days depending on panel complexity and prep work.",
+        "question": "How long does a ppf clear bra installation take?"
+      },
+      {
+        "answer": "Both work well. New vehicles protect factory paint from day one, while used vehicles benefit from our multi-stage paint correction so the film locks in a flawless finish.",
+        "question": "Should I install ppf clear bra on new paint or after paint correction?"
+      },
+      {
+        "answer": "Arrive with the car as clean as possible and avoid applying wax or sealant beforehand. We handle full decontamination in-studio before any film is applied.",
+        "question": "How do I prepare my vehicle for the appointment?"
+      },
+      {
+        "answer": "Request a quote through our contact page or call the studio. We serve clients across Scottsdale, Paradise Valley, and Phoenix with scheduled installation windows.",
+        "question": "How do I book ppf clear bra service at Apex Finish Studio?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=PPF%20Clear%20Bra",
+      "ctaText": "Request a Quote",
+      "headline": "PPF Clear Bra",
+      "subheadline": "Invisible paint protection, engineered and installed by hand in Scottsdale. Shield your daily driver, luxury vehicle, or exotic from rock chips, scratches, and road wear."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "scopeIntro": "Choose full-front coverage, high-impact zones, or complete vehicle wrapping tailored to your vehicle.",
+      "resultsIntro": "Expect a seamless, edge-tucked finish that preserves paint depth and factory brilliance.",
+      "serviceIntro": "Precision-cut PPF clear bra protection installed by certified hands in a controlled studio environment.",
+      "coverageIntro": "Serving Scottsdale, AZ, Paradise Valley, AZ, and Phoenix, AZ with studio-based ppf clear bra installation.",
+      "materialsIntro": "We install premium self-healing films with optically clear topcoats and industry-leading warranties."
+    },
+    "excerpt": "Invisible paint protection, engineered and installed by hand in Scottsdale. Shield your daily driver, luxury vehicle, or exotic from rock chips, scratches, and ",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation and Vehicle Assessment",
+          "stepNumber": 1,
+          "description": "We review your vehicle, driving habits, and coverage goals, then recommend a ppf clear bra package and provide a detailed quote."
+        },
+        {
+          "title": "Prep, Correction, and Plotting",
+          "stepNumber": 2,
+          "description": "Your vehicle receives a full decontamination wash, optional paint correction, and digital plotting of every panel for a precise, custom cut."
+        },
+        {
+          "title": "Installation and Final Inspection",
+          "stepNumber": 3,
+          "description": "Film is hand-applied, edge-tucked, and cured in our controlled studio, followed by a full quality inspection and care walkthrough before pickup."
+        }
+      ],
+      "headline": "How Your PPF Clear Bra Installation Works"
+    },
+    "features": [
+      {
+        "title": "Custom-Tailored Fitment",
+        "description": "Panels are digitally plotted and custom-cut to wrap your exact vehicle, minimizing seams and maximizing coverage on every curve."
+      },
+      {
+        "title": "Self-Healing Film Technology",
+        "description": "Advanced polyurethane layers heal light swirls and minor scratches with heat, keeping the surface glossy and optically clear for years."
+      },
+      {
+        "title": "Full-Front and Full-Body Options",
+        "description": "Select full-front clear bra coverage, high-impact zone packages, or complete vehicle protection matched to your driving style."
+      },
+      {
+        "title": "Preparation-First Installation",
+        "description": "Every ppf clear bra install begins with a decontamination wash and optional paint correction so film bonds to flawless paint."
+      }
+    ],
+    "overview": [
+      "PPF clear bra is a computer-cut, self-healing polyurethane film that bonds to your vehicle's painted surfaces to absorb rock chips, road debris, swirls, and minor scratches. At Apex Finish Studio, every installation is mapped, plotted, and custom-tailored to your panel lines for a truly invisible finish.",
+      "This service suits daily drivers, luxury vehicles, and exotics alike, whether you want full-front coverage or a complete wrap. Clients can expect a flawless, edge-tucked install, preserved factory paint, long-term resale value, and a finish that stays glossy year after year across Scottsdale, Paradise Valley, and Phoenix."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.png",
+    "relatedLinks": [
+      {
+        "label": "PPF Clear Bra in Scottsdale\nPrimary",
+        "href": "/local-services/ppf-clear-bra-scottsdale",
+        "kind": "local_service"
+      },
+      {
+        "label": "PPF Clear Bra in Paradise Valley",
+        "href": "/local-services/ppf-clear-bra-paradise-valley",
+        "kind": "local_service"
+      },
+      {
+        "label": "PPF Clear Bra in Phoenix\nPrimary",
+        "href": "/local-services/ppf-clear-bra-phoenix",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.png",
+  "seoMetadata": {
+    "h1": "PPF Clear Bra",
+    "firstH2": "Explore PPF Clear Bra",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/ppf-clear-bra",
+        "name": "PPF Clear Bra",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover ppf clear bra with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote today.",
+        "serviceType": "ppf clear bra"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a ppf clear bra installation take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most full-front installations are completed in one to two days, while full-body wraps may require three to five days depending on panel complexity and prep work.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Should I install ppf clear bra on new paint or after paint correction?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Both work well. New vehicles protect factory paint from day one, while used vehicles benefit from our multi-stage paint correction so the film locks in a flawless finish.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I prepare my vehicle for the appointment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Arrive with the car as clean as possible and avoid applying wax or sealant beforehand. We handle full decontamination in-studio before any film is applied.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book ppf clear bra service at Apex Finish Studio?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Request a quote through our contact page or call the studio. We serve clients across Scottsdale, Paradise Valley, and Phoenix with scheduled installation windows.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover ppf clear bra with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote today."
+      }
+    ],
+    "metaTitle": "Apex Finish Studio | Ppf Clear Bra (Official Site) |...",
+    "keywordDensity": 5.79,
+    "primaryKeyword": "ppf clear bra",
+    "metaDescription": "Discover ppf clear bra with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-05T01:27:34.750Z"
+}
