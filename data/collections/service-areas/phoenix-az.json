@@ -1,0 +1,258 @@
+{
+  "id": "dd2fb4a8-03a5-4cbc-b101-9286d07d04b4",
+  "title": "Phoenix, AZ",
+  "slug": "phoenix-az",
+  "primaryKeyword": "luxury car detailing in phoenix",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Showroom-Grade Finish?",
+      "buttonLink": "/contact?service=Luxury%20Car%20Detailing%20in%20Phoenix",
+      "buttonText": "Schedule Service",
+      "description": "Request a quote or call Apex Finish Studio to schedule luxury car detailing for your Phoenix vehicle today."
+    },
+    "faqs": [
+      {
+        "answer": "Most full car detailing services are completed in one to two days. Ceramic coating and paint correction projects may require additional studio time, which we confirm at booking.",
+        "question": "How long does a full car detailing appointment take?"
+      },
+      {
+        "answer": "Just remove personal belongings from the cabin. We handle all washing, decontamination, and interior prep as part of the service.",
+        "question": "Do I need to prepare my vehicle before drop-off?"
+      },
+      {
+        "answer": "Yes. Intense UV exposure makes ceramic coating especially valuable in Phoenix, protecting gloss and making routine cleaning far easier.",
+        "question": "Is ceramic coating worth it in Phoenix heat?"
+      },
+      {
+        "answer": "Call Apex Finish Studio or request a quote through our contact page. We'll confirm scope, timing, and pricing before your appointment.",
+        "question": "How do I book service from Phoenix?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Luxury%20Car%20Detailing%20in%20Phoenix",
+      "ctaText": "Schedule Service",
+      "headline": "Luxury Car Detailing in Phoenix",
+      "subheadline": "Precision detailing for Phoenix drivers who expect flawless results. From full car detailing to ceramic coating, every service is delivered to verified studio standards."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "cta_title": "Get Your Phoenix Quote",
+      "faq_title": "Phoenix Detailing FAQs",
+      "why_title": "Why Phoenix Drivers Choose Apex Finish Studio",
+      "hero_title": "Luxury Car Detailing in Phoenix",
+      "hero_subtitle": "Apex Finish Studio brings precision-level luxury car detailing to Phoenix drivers, with Scottsdale studio standards applied to every interior detail, exterior detail, and paint protection service.",
+      "process_title": "How Booking Works",
+      "section_intro": "Whether your vehicle faces daily Phoenix commuting or weekend showings, our services are built around protection, correction, and finish quality.",
+      "services_intro": "Every Phoenix appointment is scheduled directly with our Scottsdale studio and completed by trained technicians using premium products and proven methods.",
+      "services_title": "Detailing Services Available to Phoenix Clients"
+    },
+    "excerpt": "Precision detailing for Phoenix drivers who expect flawless results. From full car detailing to ceramic coating, every service is delivered to verified studio s",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation",
+          "stepNumber": 1,
+          "description": "Call or request a quote online. We assess your vehicle's condition and recommend the right detailing or protection package."
+        },
+        {
+          "title": "Scheduling",
+          "stepNumber": 2,
+          "description": "We confirm a drop-off time at our Scottsdale studio and give you a clear turnaround estimate based on service scope."
+        },
+        {
+          "title": "Completion & Pickup",
+          "stepNumber": 3,
+          "description": "Your finish is inspected against our standards, then handed over with care guidance and future maintenance recommendations."
+        }
+      ],
+      "headline": "Simple Three-Step Client Experience"
+    },
+    "features": [
+      {
+        "title": "Full Car Detailing",
+        "description": "Comprehensive interior detail and exterior detail combined, restoring cabin comfort and deep gloss in a single Phoenix appointment."
+      },
+      {
+        "title": "PPF Clear Bra Installation",
+        "description": "Self-healing paint protection film shields high-impact panels from freeway chips, sand, and sun exposure common across Phoenix."
+      },
+      {
+        "title": "Multi-Stage Paint Correction",
+        "description": "Machine polishing stages remove swirls, oxidation, and etching to reveal true color depth before any coating is applied."
+      },
+      {
+        "title": "Ceramic Coating Protection",
+        "description": "Professional-grade ceramic coating locks in corrected gloss and simplifies cleaning through Phoenix heat, dust, and UV exposure."
+      }
+    ],
+    "overview": [
+      "Apex Finish Studio provides luxury car detailing in Phoenix for daily drivers, luxury vehicles, and exotics. Our Scottsdale studio handles interior detail, exterior detail, and full car detailing with process-driven care, so every finish leaves protected, refined, and ready for Arizona sun and desert dust.",
+      "Phoenix clients choose us for long-term protection as much as shine. PPF clear bra installation, multi-stage paint correction, and ceramic coating are performed to exacting standards, with clear scheduling, honest turnaround estimates, and dedicated client care from first quote through final inspection."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/31872a0c4d55205f.png",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Interior Detail in Phoenix",
+        "href": "/local-services/interior-detail-phoenix",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detail in Phoenix",
+        "href": "/local-services/exterior-detail-phoenix",
+        "kind": "local_service"
+      },
+      {
+        "label": "Full Car Detailing in Phoenix",
+        "href": "/local-services/full-car-detailing-phoenix",
+        "kind": "local_service"
+      },
+      {
+        "label": "PPF Clear Bra in Phoenix",
+        "href": "/local-services/ppf-clear-bra-phoenix",
+        "kind": "local_service"
+      },
+      {
+        "label": "Paint Correction in Phoenix",
+        "href": "/local-services/paint-correction-phoenix",
+        "kind": "local_service"
+      },
+      {
+        "label": "Ceramic Coating in Phoenix",
+        "href": "/local-services/ceramic-coating-phoenix",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Interior Detail",
+        "slug": "interior-detail",
+        "href": "/local-services/interior-detail-phoenix",
+        "excerpt": "Precision interior detailing that restores every surface inside your vehicle to showroom condition. Serving Scottsdale, Paradise Valley, and Phoenix with meticu",
+        "featuredImageUrl": "/assets/cpt/services-interior-detail.png"
+      },
+      {
+        "title": "Exterior Detail",
+        "slug": "exterior-detail",
+        "href": "/local-services/exterior-detail-phoenix",
+        "excerpt": "Precision exterior detail services for daily drivers, luxury vehicles, and exotics. Serving Scottsdale, Paradise Valley, and Phoenix with showroom-level results",
+        "featuredImageUrl": "/assets/cpt/services-exterior-detail.png"
+      },
+      {
+        "title": "Full Car Detailing",
+        "slug": "full-car-detailing",
+        "href": "/local-services/full-car-detailing-phoenix",
+        "excerpt": "Complete interior and exterior restoration performed to exacting standards. Apex Finish Studio brings showroom-level full car detailing to Scottsdale, Paradise ",
+        "featuredImageUrl": "/assets/cpt/services-full-car-detailing.png"
+      },
+      {
+        "title": "PPF Clear Bra",
+        "slug": "ppf-clear-bra",
+        "href": "/local-services/ppf-clear-bra-phoenix",
+        "excerpt": "Invisible paint protection engineered for daily drivers, luxury vehicles, and exotics. Apex Finish Studio installs premium clear bra film with flawless, edge-to",
+        "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.png"
+      },
+      {
+        "title": "Paint Correction",
+        "slug": "paint-correction",
+        "href": "/local-services/paint-correction-phoenix",
+        "excerpt": "Restore true depth and clarity to your paint with multi-stage paint correction at Apex Finish Studio. Our precision process removes swirls, scratches, and oxida",
+        "featuredImageUrl": "/assets/cpt/services-paint-correction.png"
+      },
+      {
+        "title": "Ceramic Coating",
+        "slug": "ceramic-coating",
+        "href": "/local-services/ceramic-coating-phoenix",
+        "excerpt": "Professional ceramic coating engineered to lock in gloss and shield your paint from Arizona's harsh sun. Applied with precision at our Scottsdale studio for dai",
+        "featuredImageUrl": "/assets/cpt/services-ceramic-coating.png"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/31872a0c4d55205f.png",
+  "seoMetadata": {
+    "h1": "Luxury Car Detailing in Phoenix",
+    "firstH2": "Explore Luxury Car Detailing In Phoenix",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/service-areas/phoenix-az",
+        "name": "Luxury Car Detailing in Phoenix",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover luxury car detailing in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+        "serviceType": "luxury car detailing in phoenix"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a full car detailing appointment take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most full car detailing services are completed in one to two days. Ceramic coating and paint correction projects may require additional studio time, which we confirm at booking.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to prepare my vehicle before drop-off?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Just remove personal belongings from the cabin. We handle all washing, decontamination, and interior prep as part of the service.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is ceramic coating worth it in Phoenix heat?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Intense UV exposure makes ceramic coating especially valuable in Phoenix, protecting gloss and making routine cleaning far easier.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book service from Phoenix?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call Apex Finish Studio or request a quote through our contact page. We'll confirm scope, timing, and pricing before your appointment.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover luxury car detailing in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Luxury Car Detailing in Phoenix by Apex - Overview |...",
+    "keywordDensity": 2.76,
+    "primaryKeyword": "luxury car detailing in phoenix",
+    "metaDescription": "Discover luxury car detailing in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T21:12:38.567Z"
+}

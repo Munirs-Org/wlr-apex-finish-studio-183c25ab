@@ -1,0 +1,209 @@
+{
+  "id": "db1227f7-16e2-4de0-bb8e-48a59205e07d",
+  "title": "Full Car Detailing in Scottsdale",
+  "slug": "full-car-detailing-scottsdale",
+  "primaryKeyword": "full car detailing in scottsdale",
+  "categoryId": "9dc4958a-cec7-4150-bb61-2c922f31ab49",
+  "tags": [
+    "scottsdale",
+    "full-car-detailing"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your Full Detail Today",
+      "buttonLink": "/contact?service=Full%20Car%20Detailing%20in%20Scottsdale",
+      "buttonText": "Request a Quote",
+      "description": "Call Apex Finish Studio or request a quote online to reserve your full car detailing appointment in Scottsdale."
+    },
+    "faqs": [
+      {
+        "answer": "Most full car detailing appointments at our Scottsdale studio take between four and eight hours depending on vehicle size, condition, and whether paint correction or protective coatings are added.",
+        "question": "How long does a full car detailing appointment take?"
+      },
+      {
+        "answer": "A full detail combines our complete interior detail and exterior detail: deep cabin cleaning, leather care, hand wash, decontamination, and paint enhancement, all in one visit.",
+        "question": "What is included in a full detail versus an interior or exterior-only service?"
+      },
+      {
+        "answer": "Just remove personal belongings and valuables. Our team handles everything else, including pre-rinse, interior clearing of debris, and a final walkthrough at pickup.",
+        "question": "Do I need to prepare my car before the appointment?"
+      },
+      {
+        "answer": "Call Apex Finish Studio directly or use our contact page to request a quote. We recommend booking ahead since full detail slots fill quickly.",
+        "question": "How do I book full car detailing in Scottsdale?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Full%20Car%20Detailing%20in%20Scottsdale",
+      "ctaText": "Request a Quote",
+      "headline": "Full Car Detailing in Scottsdale",
+      "subheadline": "Apex Finish Studio delivers meticulous full car detailing for Scottsdale drivers who expect showroom results. Every interior and exterior surface is restored with precision, care, and premium products."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "heroTitle": "Full Car Detailing in Scottsdale",
+      "heroEyebrow": "Scottsdale Auto Detailing Studio",
+      "faqsHeadline": "Frequently Asked Questions",
+      "locationLine": "Proudly serving Scottsdale, AZ and nearby communities.",
+      "sectionIntro": "Apex Finish Studio is Scottsdale's precision detailing destination, delivering full car detailing with verified standards and dedicated client care from first call to final inspection.",
+      "faqsSubheadline": "Answers for Scottsdale clients considering a full detail.",
+      "processHeadline": "How Booking Works",
+      "featuresHeadline": "What Our Full Detail Includes",
+      "relatedLinksLabel": "Helpful Resources",
+      "ctaSectionHeadline": "Ready for a Showroom Finish?",
+      "processSubheadline": "A simple, transparent process from your first call to key handoff.",
+      "featuresSubheadline": "Every full car detailing appointment covers the details other shops skip.",
+      "ctaSectionDescription": "Call Apex Finish Studio or request a quote online to reserve your full car detailing appointment in Scottsdale."
+    },
+    "excerpt": "Apex Finish Studio delivers meticulous full car detailing for Scottsdale drivers who expect showroom results. Every interior and exterior surface is restored wi",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Quote",
+          "stepNumber": 1,
+          "description": "Call or submit our contact form. We assess your vehicle's condition and recommend the right full detailing package with transparent pricing."
+        },
+        {
+          "title": "Drop-Off & Detail",
+          "stepNumber": 2,
+          "description": "Bring your vehicle to our Scottsdale studio. Our technicians perform the complete interior and exterior detail using premium products and proven methods."
+        },
+        {
+          "title": "Inspection & Pickup",
+          "stepNumber": 3,
+          "description": "We walk you through the finished results, share care recommendations, and hand back keys to a fully refreshed vehicle."
+        }
+      ],
+      "headline": "Your Full Detail, Step by Step"
+    },
+    "features": [
+      {
+        "title": "Complete Interior Detail",
+        "description": "Deep extraction of carpets and upholstery, steam sanitization, leather conditioning, and full surface care for a like-new cabin."
+      },
+      {
+        "title": "Full Exterior Detail",
+        "description": "Hand wash, decontamination, wheel and trim restoration, and paint-enhancing polish that brings back depth and gloss."
+      },
+      {
+        "title": "Multi-Stage Paint Correction",
+        "description": "Machine polishing that removes swirls, scratches, and oxidation for mirror-level clarity on daily drivers and exotics alike."
+      },
+      {
+        "title": "Protective Finishing Options",
+        "description": "Add ceramic coating or PPF clear bra installation for lasting defense against Scottsdale sun, dust, and road grime."
+      }
+    ],
+    "overview": [
+      "Full car detailing in Scottsdale at Apex Finish Studio combines a complete interior detail with a full exterior detail in one seamless appointment. Our trained technicians deep-clean cabins, restore paint clarity, and protect every surface using premium products suited to daily drivers, luxury vehicles, and exotics.",
+      "Scottsdale's desert sun, dust, and hard water are hard on vehicles. Our full car detailing service addresses these local challenges directly, reversing interior wear and exterior dullness so your car leaves our studio looking refreshed, protected, and ready for the road."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-full-car-detailing.png",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Full Car Detailing Details",
+        "href": "/services/full-car-detailing",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Scottsdale, AZ",
+        "href": "/service-areas/scottsdale-az",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Full Car Detailing",
+      "href": "/services/full-car-detailing"
+    },
+    "parentArea": {
+      "title": "Scottsdale, AZ",
+      "href": "/service-areas/scottsdale-az"
+    }
+  },
+  "featuredImageUrl": "/assets/cpt/services-full-car-detailing.png",
+  "seoMetadata": {
+    "h1": "Full Car Detailing in Scottsdale",
+    "firstH2": "Explore Full Car Detailing In Scottsdale",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/local-services/full-car-detailing-scottsdale",
+        "name": "Full Car Detailing in Scottsdale",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover full car detailing in scottsdale with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+        "serviceType": "full car detailing in scottsdale"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a full car detailing appointment take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most full car detailing appointments at our Scottsdale studio take between four and eight hours depending on vehicle size, condition, and whether paint correction or protective coatings are added.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is included in a full detail versus an interior or exterior-only service?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A full detail combines our complete interior detail and exterior detail: deep cabin cleaning, leather care, hand wash, decontamination, and paint enhancement, all in one visit.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to prepare my car before the appointment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Just remove personal belongings and valuables. Our team handles everything else, including pre-rinse, interior clearing of debris, and a final walkthrough at pickup.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book full car detailing in Scottsdale?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call Apex Finish Studio directly or use our contact page to request a quote. We recommend booking ahead since full detail slots fill quickly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover full car detailing in scottsdale with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Apex | Full Car Detailing In Scottsdale (Overview) |...",
+    "keywordDensity": 3.38,
+    "primaryKeyword": "full car detailing in scottsdale",
+    "metaDescription": "Discover full car detailing in scottsdale with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T21:13:15.228Z"
+}

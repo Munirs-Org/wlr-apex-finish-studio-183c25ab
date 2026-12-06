@@ -1,0 +1,208 @@
+{
+  "id": "dcde68f0-35c4-42e9-a693-a147e9a638a1",
+  "title": "Full Car Detailing in Paradise Valley",
+  "slug": "full-car-detailing-paradise-valley",
+  "primaryKeyword": "full car detailing in paradise valley",
+  "categoryId": "9dc4958a-cec7-4150-bb61-2c922f31ab49",
+  "tags": [
+    "paradise-valley",
+    "full-car-detailing"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your Full Detail Today",
+      "buttonLink": "/contact?service=Full%20Car%20Detailing%20in%20Paradise%20Valley",
+      "buttonText": "Request a Quote",
+      "description": "Paradise Valley drivers trust Apex Finish Studio for dependable, precision-level full car detailing. Call now or request a quote and reserve your spot."
+    },
+    "faqs": [
+      {
+        "answer": "Most full car detailing appointments take between 5 and 8 hours depending on vehicle size and condition. Exotics and heavily soiled interiors may require additional time, which we confirm during your quote.",
+        "question": "How long does a full car detailing service take?"
+      },
+      {
+        "answer": "Yes. Apex Finish Studio regularly details luxury vehicles and exotics for Paradise Valley clients, using paint-safe methods and material-appropriate products for premium interiors and finishes.",
+        "question": "Do you service luxury and exotic vehicles from Paradise Valley?"
+      },
+      {
+        "answer": "Simply remove personal belongings and valuables. We handle everything else, including pre-treatment, decontamination, and post-detail care guidance at pickup.",
+        "question": "How should I prepare my car for a full detail?"
+      },
+      {
+        "answer": "Call our studio directly or submit the quote request form on our contact page. We'll confirm availability, provide pricing, and reserve your appointment.",
+        "question": "How do I book full car detailing in Paradise Valley?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Full%20Car%20Detailing%20in%20Paradise%20Valley",
+      "ctaText": "Request a Quote",
+      "headline": "Full Car Detailing in Paradise Valley",
+      "subheadline": "Apex Finish Studio brings precision full car detailing to Paradise Valley drivers who expect showroom results. Every interior and exterior detail is completed with verified care, one vehicle at a time."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "ctaText": "Call Apex Finish Studio today or request your quote online to book full car detailing in Paradise Valley.",
+      "ctaTitle": "Ready for a Showroom Finish?",
+      "faqTitle": "Frequently Asked Questions",
+      "heroTitle": "Full Car Detailing in Paradise Valley",
+      "faqSubtitle": "Answers for Paradise Valley clients considering a full detail.",
+      "heroEyebrow": "Paradise Valley, AZ",
+      "processTitle": "How It Works",
+      "featuresTitle": "What's Included",
+      "processSubtitle": "A simple, transparent process from your first call to final delivery.",
+      "featuresSubtitle": "Every full detail is performed by trained specialists using premium products and proven techniques.",
+      "sectionIntroText": "From deep interior restoration to flawless exterior finishing, our full car detailing service covers every surface with precision and care.",
+      "sectionIntroTitle": "Complete Detailing, Done Right"
+    },
+    "excerpt": "Apex Finish Studio brings precision full car detailing to Paradise Valley drivers who expect showroom results. Every interior and exterior detail is completed w",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Quote",
+          "stepNumber": 1,
+          "description": "Call or send a message with your vehicle details. We assess condition, discuss goals, and provide a clear, upfront quote."
+        },
+        {
+          "title": "Scheduled Detail Session",
+          "stepNumber": 2,
+          "description": "Drop off at our Scottsdale studio at your reserved time. Our specialists complete the full interior and exterior detail with documented quality checks."
+        },
+        {
+          "title": "Walkaround & Delivery",
+          "stepNumber": 3,
+          "description": "Review the finished vehicle with your technician, receive care recommendations, and drive home with a protected, showroom-level finish."
+        }
+      ],
+      "headline": "Your Full Detail, Step by Step"
+    },
+    "features": [
+      {
+        "title": "Complete Interior Detail",
+        "description": "Deep cleaning of carpets, upholstery, leather, vents, and trim using safe, material-specific products for a like-new cabin."
+      },
+      {
+        "title": "Full Exterior Decontamination",
+        "description": "Hand wash, clay bar treatment, and wheel and trim restoration to remove bonded contaminants desert driving leaves behind."
+      },
+      {
+        "title": "Machine Polishing & Gloss Enhancement",
+        "description": "Multi-stage polishing that reduces swirls and light defects, restoring depth and clarity to your paint."
+      },
+      {
+        "title": "Protective Finishing Options",
+        "description": "Sealants, ceramic coating, and PPF clear bra upgrades available to lock in results and shield Paradise Valley vehicles from sun and dust."
+      }
+    ],
+    "overview": [
+      "Full car detailing in Paradise Valley is a complete top-to-bottom service that restores both the interior and exterior of your vehicle. Apex Finish Studio combines deep interior cleaning, exterior decontamination, machine polishing, and protective finishing to bring daily drivers, luxury vehicles, and exotics back to showroom condition.",
+      "Paradise Valley clients choose Apex Finish Studio for meticulous, appointment-based care from a precision detailing studio in nearby Scottsdale. Expect honest recommendations, careful handling of premium paint and materials, and results that protect your vehicle's value and appearance for the long term."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-full-car-detailing.png",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Full Car Detailing Details",
+        "href": "/services/full-car-detailing",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Paradise Valley, AZ",
+        "href": "/service-areas/paradise-valley-az",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Full Car Detailing",
+      "href": "/services/full-car-detailing"
+    },
+    "parentArea": {
+      "title": "Paradise Valley, AZ",
+      "href": "/service-areas/paradise-valley-az"
+    }
+  },
+  "featuredImageUrl": "/assets/cpt/services-full-car-detailing.png",
+  "seoMetadata": {
+    "h1": "Full Car Detailing in Paradise Valley",
+    "firstH2": "Explore Full Car Detailing In Paradise Valley",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/local-services/full-car-detailing-paradise-valley",
+        "name": "Full Car Detailing in Paradise Valley",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover full car detailing in paradise valley with Apex Finish Studio. Delivering dependable quality and verified care in Scottsdale. Call us now.",
+        "serviceType": "full car detailing in paradise valley"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a full car detailing service take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most full car detailing appointments take between 5 and 8 hours depending on vehicle size and condition. Exotics and heavily soiled interiors may require additional time, which we confirm during your quote.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you service luxury and exotic vehicles from Paradise Valley?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Apex Finish Studio regularly details luxury vehicles and exotics for Paradise Valley clients, using paint-safe methods and material-appropriate products for premium interiors and finishes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare my car for a full detail?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply remove personal belongings and valuables. We handle everything else, including pre-treatment, decontamination, and post-detail care guidance at pickup.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book full car detailing in Paradise Valley?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call our studio directly or submit the quote request form on our contact page. We'll confirm availability, provide pricing, and reserve your appointment.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover full car detailing in paradise valley with Apex Finish Studio. Delivering dependable quality and verified care in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Full Car Detailing In Paradise Valley by Apex - HQ |...",
+    "keywordDensity": 5.05,
+    "primaryKeyword": "full car detailing in paradise valley",
+    "metaDescription": "Discover full car detailing in paradise valley with Apex Finish Studio. Delivering dependable quality and verified care in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T21:13:14.892Z"
+}

@@ -1,0 +1,202 @@
+{
+  "id": "2b09efab-a901-4023-97aa-38ff4d370f07",
+  "title": "Interior Detail in Phoenix",
+  "slug": "interior-detail-phoenix",
+  "primaryKeyword": "interior detail in phoenix",
+  "categoryId": "1dcfba3f-db88-45a1-b554-c806e429f173",
+  "tags": [
+    "phoenix",
+    "interior-detail"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your Interior Detail in Phoenix",
+      "buttonLink": "/contact?service=Interior%20Detail%20in%20Phoenix",
+      "buttonText": "Request a Quote",
+      "description": "Call Apex Finish Studio now or request a quote online to reserve your appointment and restore your cabin to showroom condition."
+    },
+    "faqs": [
+      {
+        "answer": "Most interior details take 3 to 5 hours depending on vehicle size and cabin condition. Heavily soiled interiors or pet hair removal may require additional time, which we confirm during your quote.",
+        "question": "How long does an interior detail in Phoenix take?"
+      },
+      {
+        "answer": "The service covers vacuuming, carpet and upholstery extraction, steam sanitization of touchpoints, leather cleaning and conditioning, dashboard and trim care, interior glass, and vent dusting. See our main interior detail service page for the full checklist.",
+        "question": "What does the interior detail include?"
+      },
+      {
+        "answer": "Simply remove personal belongings and valuables from the cabin and trunk. We handle everything else, including child seats if you let us know in advance.",
+        "question": "How should I prepare my vehicle?"
+      },
+      {
+        "answer": "Call our studio directly or use our contact page to request a quote. We serve Phoenix and Scottsdale clients with scheduled appointments and prompt confirmation.",
+        "question": "How do I book with Apex Finish Studio?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Interior%20Detail%20in%20Phoenix",
+      "ctaText": "Request a Quote",
+      "headline": "Interior Detail in Phoenix",
+      "subheadline": "Precision cabin care for daily drivers, luxury vehicles, and exotics across Phoenix. Apex Finish Studio restores every surface to showroom standard."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "ctaIntro": "Ready for a spotless cabin? Call Apex Finish Studio or request your quote online today.",
+      "faqIntro": "Answers to the questions Phoenix clients ask most before booking an interior detail.",
+      "subheadline": "Precision cabin care for daily drivers, luxury vehicles, and exotics across Phoenix.",
+      "featureIntro": "Our interior detailing process targets the surfaces Phoenix drivers touch and see every day.",
+      "processIntro": "Booking interior detail in Phoenix is simple: tell us about your vehicle, drop it off or schedule pickup, and drive home to a restored cabin.",
+      "sectionIntro": "Every interior detail in Phoenix follows our studio-grade checklist, from deep extraction to final inspection, so results are consistent every visit."
+    },
+    "excerpt": "Precision cabin care for daily drivers, luxury vehicles, and exotics across Phoenix. Apex Finish Studio restores every surface to showroom standard.",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Quote",
+          "stepNumber": 1,
+          "description": "Call or submit our contact form. We assess your vehicle type, cabin condition, and goals, then provide a clear quote and schedule."
+        },
+        {
+          "title": "Full Cabin Detail",
+          "stepNumber": 2,
+          "description": "Our technicians complete vacuuming, extraction, steam sanitization, leather care, and glass work using studio-grade tools and products."
+        },
+        {
+          "title": "Inspection & Pickup",
+          "stepNumber": 3,
+          "description": "Every vehicle passes a documented final inspection. We walk you through results and share maintenance tips before handoff."
+        }
+      ],
+      "headline": "How Your Phoenix Interior Detail Works"
+    },
+    "features": [
+      {
+        "title": "Deep Extraction & Steam Sanitization",
+        "description": "Hot-water extraction and steam treatment lift embedded desert dust, stains, and odors from carpets, mats, and upholstery."
+      },
+      {
+        "title": "Leather Cleaning & Conditioning",
+        "description": "pH-balanced cleansers and premium conditioners restore suppleness and protect leather from Phoenix heat and UV exposure."
+      },
+      {
+        "title": "Dashboard & Trim Restoration",
+        "description": "UV-safe dressings and meticulous panel work revive faded plastics, vinyl, and trim baked by intense Arizona sun."
+      },
+      {
+        "title": "Interior Protection Options",
+        "description": "Fabric guards and ceramic-based interior coatings add lasting stain and UV resistance for daily drivers and luxury vehicles alike."
+      }
+    ],
+    "overview": [
+      "Our interior detail in Phoenix is a deep, meticulous restoration of your cabin: vacuumed and extracted carpets and upholstery, steam-sanitized touchpoints, conditioned leather, and streak-free glass. It is built for Phoenix drivers dealing with desert dust, sun-baked dashboards, and daily commutes.",
+      "Clients choose Apex Finish Studio for interior detail in Phoenix because every visit follows a verified checklist and a dedicated point of contact. Whether you drive a work truck, a weekend luxury coupe, or an exotic, you get the same measured, repeatable standard of clean."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-interior-detail.png",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Interior Detail Details",
+        "href": "/services/interior-detail",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Phoenix, AZ",
+        "href": "/service-areas/phoenix-az",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Interior Detail",
+      "href": "/services/interior-detail"
+    },
+    "parentArea": {
+      "title": "Phoenix, AZ",
+      "href": "/service-areas/phoenix-az"
+    }
+  },
+  "featuredImageUrl": "/assets/cpt/services-interior-detail.png",
+  "seoMetadata": {
+    "h1": "Interior Detail in Phoenix",
+    "firstH2": "Explore Interior Detail In Phoenix",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/local-services/interior-detail-phoenix",
+        "name": "Interior Detail in Phoenix",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover interior detail in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+        "serviceType": "interior detail in phoenix"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an interior detail in Phoenix take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most interior details take 3 to 5 hours depending on vehicle size and cabin condition. Heavily soiled interiors or pet hair removal may require additional time, which we confirm during your quote.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What does the interior detail include?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The service covers vacuuming, carpet and upholstery extraction, steam sanitization of touchpoints, leather cleaning and conditioning, dashboard and trim care, interior glass, and vent dusting. See our main interior detail service page for the full checklist.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare my vehicle?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply remove personal belongings and valuables from the cabin and trunk. We handle everything else, including child seats if you let us know in advance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book with Apex Finish Studio?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call our studio directly or use our contact page to request a quote. We serve Phoenix and Scottsdale clients with scheduled appointments and prompt confirmation.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover interior detail in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Interior Detail In Phoenix | Apex Finish Studio HQ |...",
+    "keywordDensity": 4.82,
+    "primaryKeyword": "interior detail in phoenix",
+    "metaDescription": "Discover interior detail in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T21:12:59.913Z"
+}
