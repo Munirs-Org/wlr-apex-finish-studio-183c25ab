@@ -1,0 +1,204 @@
+{
+  "id": "e2299004-d4d1-4ff6-8850-0990d49c4bf2",
+  "title": "Exterior Detail in Phoenix",
+  "slug": "exterior-detail-phoenix",
+  "primaryKeyword": "exterior detail in phoenix",
+  "categoryId": "897d7e2e-cc31-4770-81f1-77e764ed60d2",
+  "tags": [
+    "phoenix",
+    "exterior-detail"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your Exterior Detail Today",
+      "buttonLink": "/contact?service=Exterior%20Detail%20in%20Phoenix",
+      "buttonText": "Schedule Service",
+      "description": "Call Apex Finish Studio or request a quote online to reserve your exterior detail in Phoenix. Dedicated client care and verified standards, every visit."
+    },
+    "faqs": [
+      {
+        "answer": "Most exterior details take two to four hours depending on vehicle size, paint condition, and the level of contamination. Heavily soiled or oversized vehicles may require additional time, which we confirm at booking.",
+        "question": "How long does an exterior detail in Phoenix take?"
+      },
+      {
+        "answer": "For Phoenix vehicles exposed to intense sun and dust, we recommend an exterior detail every two to three months, paired with regular maintenance washes to keep protection and gloss at their peak.",
+        "question": "How often should I get my exterior detailed?"
+      },
+      {
+        "answer": "Just remove personal items from the exterior and bed of trucks if applicable. We handle everything else, including pre-rinse, wash, decontamination, and drying. No special preparation is required.",
+        "question": "Do I need to prepare my car before the appointment?"
+      },
+      {
+        "answer": "Call our studio or use the contact form on our website to request a quote. We will confirm availability, provide pricing based on your vehicle, and schedule a time that works for you.",
+        "question": "How do I book an exterior detail with Apex Finish Studio?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Exterior%20Detail%20in%20Phoenix",
+      "ctaText": "Schedule Service",
+      "headline": "Exterior Detail in Phoenix",
+      "subheadline": "Precision exterior detailing for Phoenix drivers who expect flawless paint, glass, and wheels. Apex Finish Studio delivers showroom-level results with dedicated client care."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "why_body": "Apex Finish Studio is a precision detailing studio in Scottsdale serving clients throughout Phoenix. We treat every vehicle, from daily commuters to exotics, with the same disciplined standards: controlled wash methods, thorough decontamination, and careful final inspection. Clients choose us for consistent results, honest recommendations, and dedicated communication from booking through pickup.",
+      "intro_body": "Phoenix roads are tough on paint: blowing dust, intense UV, and mineral-heavy water all work against your finish. Our exterior detail in Phoenix is designed to reverse that damage with a methodical, paint-safe process. From the first hand wash to the final inspection, every step is performed by trained detailers using professional products and techniques suited to Arizona conditions.",
+      "local_body": "Our studio is a short drive from Phoenix, making it easy to fit a professional exterior detail into your week. We welcome clients from across the Phoenix metro area and tailor each service to local conditions, including sun-faded trim, baked-on road film, and hard water spotting. Learn more on our Phoenix service area page.",
+      "quote_block": "The best exterior detail in Phoenix starts with a conversation. Call Apex Finish Studio and we will build the right plan for your vehicle.",
+      "why_heading": "Why Phoenix Drivers Choose Apex Finish Studio",
+      "closing_body": "Ready to restore gloss and protect your paint? Explore our full exterior detail service or contact our team to schedule your visit. We are happy to answer questions about timing, pricing, and preparation before you book.",
+      "intro_heading": "Explore Exterior Detail In Phoenix",
+      "local_heading": "Serving Phoenix From Our Scottsdale Studio"
+    },
+    "excerpt": "Precision exterior detailing for Phoenix drivers who expect flawless paint, glass, and wheels. Apex Finish Studio delivers showroom-level results with dedicated",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation and Booking",
+          "stepNumber": 1,
+          "description": "Call or request a quote online. We assess your vehicle's condition, discuss goals, and recommend the right exterior detail package for your paint type and usage."
+        },
+        {
+          "title": "Wash and Decontamination",
+          "stepNumber": 2,
+          "description": "Your vehicle receives a full hand wash, wheel and tire deep clean, and chemical and mechanical decontamination to remove everything a standard wash leaves behind."
+        },
+        {
+          "title": "Protection and Final Inspection",
+          "stepNumber": 3,
+          "description": "We apply a protective layer, dress tires and trim, clean the glass, and walk the vehicle with you to confirm every panel meets our verified standards."
+        }
+      ],
+      "headline": "How Your Exterior Detail Works"
+    },
+    "features": [
+      {
+        "title": "Two-Bucket Hand Wash",
+        "description": "A swirl-safe contact wash using the two-bucket method, plush microfiber, and pH-balanced soap to lift Phoenix dust without marring the paint."
+      },
+      {
+        "title": "Full Decontamination",
+        "description": "Iron remover, tar treatment, and clay bar work strip bonded contamination from paint and glass, leaving a smooth, gloss-ready surface."
+      },
+      {
+        "title": "Wheels, Tires, and Trim",
+        "description": "Deep wheel cleaning, tire dressing, and trim restoration address the areas Arizona sun and brake dust hit hardest."
+      },
+      {
+        "title": "Protective Finishing Layer",
+        "description": "A hand-applied sealant or spray ceramic booster locks in gloss and adds months of defense against UV exposure and water spotting."
+      }
+    ],
+    "overview": [
+      "Our exterior detail in Phoenix is built for drivers who want more than a quick wash. Every visit includes a careful hand wash, decontamination, wheel and tire care, and paint-safe drying to protect your finish against desert dust, sun exposure, and hard water.",
+      "Apex Finish Studio serves Phoenix clients from our Scottsdale studio, working on daily drivers, luxury vehicles, and exotics with the same verified standards. Expect sharper gloss, cleaner glass, and a finish that stays protected between visits."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Exterior Detail Details",
+        "href": "/services/exterior-detail",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Phoenix, AZ",
+        "href": "/service-areas/phoenix-az",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Exterior Detail",
+      "href": "/services/exterior-detail"
+    },
+    "parentArea": {
+      "title": "Phoenix, AZ",
+      "href": "/service-areas/phoenix-az"
+    }
+  },
+  "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+  "seoMetadata": {
+    "h1": "Exterior Detail in Phoenix",
+    "firstH2": "Explore Exterior Detail In Phoenix",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/local-services/exterior-detail-phoenix",
+        "name": "Exterior Detail in Phoenix",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover exterior detail in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+        "serviceType": "exterior detail in phoenix"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an exterior detail in Phoenix take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most exterior details take two to four hours depending on vehicle size, paint condition, and the level of contamination. Heavily soiled or oversized vehicles may require additional time, which we confirm at booking.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should I get my exterior detailed?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "For Phoenix vehicles exposed to intense sun and dust, we recommend an exterior detail every two to three months, paired with regular maintenance washes to keep protection and gloss at their peak.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to prepare my car before the appointment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Just remove personal items from the exterior and bed of trucks if applicable. We handle everything else, including pre-rinse, wash, decontamination, and drying. No special preparation is required.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book an exterior detail with Apex Finish Studio?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call our studio or use the contact form on our website to request a quote. We will confirm availability, provide pricing based on your vehicle, and schedule a time that works for you.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover exterior detail in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now."
+      }
+    ],
+    "metaTitle": "Exterior Detail In Phoenix | Apex Finish Studio HQ |...",
+    "keywordDensity": 3.67,
+    "primaryKeyword": "exterior detail in phoenix",
+    "metaDescription": "Discover exterior detail in phoenix with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T22:45:27.800Z"
+}

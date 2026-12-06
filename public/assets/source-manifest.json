@@ -1,0 +1,144 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 23,
+  "assets": [
+    {
+      "slot": "about__features__card-image",
+      "targetFile": "/assets/images/about__features__card-image.webp",
+      "sourceFile": "website-images/about__features__card-image.webp",
+      "sha256": "49bf190e0d32eb0d291935f4968d81d7fbfb851f534a9fb0325373771975a97f"
+    },
+    {
+      "slot": "about__hero__background",
+      "targetFile": "/assets/images/about__hero__background.webp",
+      "sourceFile": "website-images/about__hero__background.webp",
+      "sha256": "f7e5348c92bba48ee2fac94895e458d6f81eda1345d06474469ce2f6acea581d"
+    },
+    {
+      "slot": "about__product-grid__card-image-2",
+      "targetFile": "/assets/images/about__product-grid__card-image-2.webp",
+      "sourceFile": "website-images/about__product-grid__card-image-2.webp",
+      "sha256": "1a6d0995327d0a46eebbada0c4160d53b2ce4ece5d4f4832d4e4b0971b16dbef"
+    },
+    {
+      "slot": "about__product-grid__card-image-3",
+      "targetFile": "/assets/images/about__product-grid__card-image-3.webp",
+      "sourceFile": "website-images/about__product-grid__card-image-3.webp",
+      "sha256": "a0c21e2cc8f4a35c71f7fb0bf6e826e31087da7878232bd62f131f144b742b91"
+    },
+    {
+      "slot": "about__product-grid__card-image-4",
+      "targetFile": "/assets/images/about__product-grid__card-image-4.webp",
+      "sourceFile": "website-images/about__product-grid__card-image-4.webp",
+      "sha256": "4fc8a796c81d9b0f971bf7e26543a9936f31f04dd35872e0c809b883720b94c7"
+    },
+    {
+      "slot": "about__product-grid__card-image",
+      "targetFile": "/assets/images/about__product-grid__card-image.webp",
+      "sourceFile": "website-images/about__product-grid__card-image.webp",
+      "sha256": "c33133089107d04584f886a00d63d02f8b8f8e9c241fed247d5880d3efb00094"
+    },
+    {
+      "slot": "contact__hero__background",
+      "targetFile": "/assets/images/contact__hero__background.webp",
+      "sourceFile": "website-images/contact__hero__background.webp",
+      "sha256": "f90fc9f279f533bd97379f1362f4ae5d5a58709448521b3778fac196522a0f5a"
+    },
+    {
+      "slot": "faq__hero__background",
+      "targetFile": "/assets/images/faq__hero__background.webp",
+      "sourceFile": "website-images/faq__hero__background.webp",
+      "sha256": "64b73f557b7eb8e6249b6d70eef7eab1bba236184f4cc87a9c58ed0c9d9b5e77"
+    },
+    {
+      "slot": "home__hero__background",
+      "targetFile": "/assets/images/home__hero__background.webp",
+      "sourceFile": "website-images/home__hero__background.webp",
+      "sha256": "55ad2f6a344fad4c3a40d31751dd906de469dd3b713fd1ea10debf97a6977a66"
+    },
+    {
+      "slot": "home__product-grid__card-image-2",
+      "targetFile": "/assets/images/home__product-grid__card-image-2.webp",
+      "sourceFile": "website-images/home__product-grid__card-image-2.webp",
+      "sha256": "04b7313972e27f8b07065b6749c10f164614388c5a3f664e86d024b58234a9ed"
+    },
+    {
+      "slot": "home__product-grid__card-image-3",
+      "targetFile": "/assets/images/home__product-grid__card-image-3.webp",
+      "sourceFile": "website-images/home__product-grid__card-image-3.webp",
+      "sha256": "97d6bc7fae17738fcd378c9e3715414a947f0ae9c93b8b0eb8825f595c6df1a3"
+    },
+    {
+      "slot": "home__product-grid__card-image",
+      "targetFile": "/assets/images/home__product-grid__card-image.webp",
+      "sourceFile": "website-images/home__product-grid__card-image.webp",
+      "sha256": "be74e90691873ca1d32786155292fb0227f0b6fde34a9c161a31228bf146cbbd"
+    },
+    {
+      "slot": "service-areas__features__card-image-2",
+      "targetFile": "/assets/images/service-areas__features__card-image-2.webp",
+      "sourceFile": "website-images/service-areas__features__card-image-2.webp",
+      "sha256": "3b19c9c44ddfe4975273757588dcb4826e9e0bf7c0b431a1755dc5a71d06c878"
+    },
+    {
+      "slot": "service-areas__features__card-image-3",
+      "targetFile": "/assets/images/service-areas__features__card-image-3.webp",
+      "sourceFile": "website-images/service-areas__features__card-image-3.webp",
+      "sha256": "ea6363469773ac3ae09fc619634b17fca9cdf5df88888e57b293da1f6f458493"
+    },
+    {
+      "slot": "service-areas__features__card-image",
+      "targetFile": "/assets/images/service-areas__features__card-image.webp",
+      "sourceFile": "website-images/service-areas__features__card-image.webp",
+      "sha256": "d78ecbd0817cedb39ab4af31a0d3426b86ba06c38df76b45709e66893319b8bf"
+    },
+    {
+      "slot": "service-areas__hero__background",
+      "targetFile": "/assets/images/service-areas__hero__background.webp",
+      "sourceFile": "website-images/service-areas__hero__background.webp",
+      "sha256": "5388e98c0926b7ca829f439d3e02b14cb27e9122083f21e158e093dd70c4ba1e"
+    },
+    {
+      "slot": "services__hero__background",
+      "targetFile": "/assets/images/services__hero__background.webp",
+      "sourceFile": "website-images/services__hero__background.webp",
+      "sha256": "13fc45fbe217b8fd37abc632ae21a3a0276c751e338943fd9b2478059ff80f42"
+    },
+    {
+      "slot": "services__product-grid__card-image-2",
+      "targetFile": "/assets/images/services__product-grid__card-image-2.webp",
+      "sourceFile": "website-images/services__product-grid__card-image-2.webp",
+      "sha256": "24b6c952cc71d46e5bebd802b52e421501678488af2640450403079ddbd8ae72"
+    },
+    {
+      "slot": "services__product-grid__card-image-3",
+      "targetFile": "/assets/images/services__product-grid__card-image-3.webp",
+      "sourceFile": "website-images/services__product-grid__card-image-3.webp",
+      "sha256": "d1ceafe7b11043ed6653b4f06b38caf183a1b53741d9e249c2f3556902ff3c68"
+    },
+    {
+      "slot": "services__product-grid__card-image-4",
+      "targetFile": "/assets/images/services__product-grid__card-image-4.webp",
+      "sourceFile": "website-images/services__product-grid__card-image-4.webp",
+      "sha256": "bb676ae56044ee542becd54e74e36b085929aab8df30f5fdd00bedf11662a2bc"
+    },
+    {
+      "slot": "services__product-grid__card-image-5",
+      "targetFile": "/assets/images/services__product-grid__card-image-5.webp",
+      "sourceFile": "website-images/services__product-grid__card-image-5.webp",
+      "sha256": "f2033d4e635ed6bba2fb1d6b43fd91fac68111d6000380dbe123f212ab9f75cc"
+    },
+    {
+      "slot": "services__product-grid__card-image-6",
+      "targetFile": "/assets/images/services__product-grid__card-image-6.webp",
+      "sourceFile": "website-images/services__product-grid__card-image-6.webp",
+      "sha256": "c235fab660485a148e20493babd1a679de178385e66143523a1c009628ca6907"
+    },
+    {
+      "slot": "services__product-grid__card-image",
+      "targetFile": "/assets/images/services__product-grid__card-image.webp",
+      "sourceFile": "website-images/services__product-grid__card-image.webp",
+      "sha256": "83ea6aee4408c822e7bb9caf544cf63120c08e4fdb25dcdc9eac268acb5c0d25"
+    }
+  ]
+}
