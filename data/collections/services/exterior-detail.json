@@ -1,0 +1,208 @@
+{
+  "id": "f5994ad4-0014-41b1-b1b8-d8be01bd6610",
+  "title": "Exterior Detail",
+  "slug": "exterior-detail",
+  "primaryKeyword": "exterior detail",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Showroom Shine?",
+      "buttonLink": "/contact?service=Exterior%20Detail",
+      "buttonText": "Request a Quote",
+      "description": "Book your exterior detail with Apex Finish Studio and protect your vehicle against the Arizona elements. Request a quote today."
+    },
+    "faqs": [
+      {
+        "answer": "Most exterior detail services take two to four hours depending on vehicle size and condition. Heavily soiled vehicles or larger SUVs and trucks may require additional time, which we confirm during your consultation.",
+        "question": "How long does an exterior detail take?"
+      },
+      {
+        "answer": "Your exterior detail includes a hand wash, wheel and tire cleaning, iron and clay decontamination, paint-safe drying, glass cleaning, trim dressing, and a gloss-enhancing sealant for lasting protection.",
+        "question": "What is included in an exterior detail?"
+      },
+      {
+        "answer": "Simply remove personal items from the exterior and any roof accessories like racks or crossbars. We handle everything else, and there is no need to wash your vehicle beforehand.",
+        "question": "How should I prepare my vehicle for an exterior detail?"
+      },
+      {
+        "answer": "Request a quote through our contact page or call the studio directly. We serve Scottsdale, Paradise Valley, and Phoenix, and we will confirm your appointment time and pricing before you arrive.",
+        "question": "How do I book an exterior detail at Apex Finish Studio?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Exterior%20Detail",
+      "ctaText": "Request a Quote",
+      "headline": "Exterior Detail",
+      "subheadline": "Precision exterior detail services for daily drivers, luxury vehicles, and exotics. Serving Scottsdale, Paradise Valley, and Phoenix with showroom-level results."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "cta_body": "Schedule your exterior detail with Apex Finish Studio and see the difference precision makes. Call or request a quote online and we will confirm a time that works for you.",
+      "areas_body": "Apex Finish Studio delivers expert exterior detail service across Scottsdale, Paradise Valley, and Phoenix. Wherever you are in the Valley, your vehicle receives the same meticulous, paint-safe care.",
+      "cta_button": "Request a Quote",
+      "intro_body": "Our exterior detail goes far beyond a quick wash. Every panel is hand cleaned, chemically decontaminated, and finished to a high gloss, with attention paid to wheels, tires, glass, and trim. The result is a vehicle that looks freshly detailed every time you drive it.",
+      "cta_heading": "Ready for a Flawless Exterior Detail?",
+      "contact_body": "Our team is ready to restore your vehicle's shine. Reach out for a fast, accurate quote and expert recommendations for your specific vehicle.",
+      "process_body": "From the first consultation to the final inspection, our exterior detail follows a proven, paint-safe workflow. You always know what is being done to your vehicle and why, with no upsells or surprises along the way.",
+      "related_body": "Pair your exterior detail with interior detail, full car detailing, PPF clear bra installation, multi-stage paint correction, or ceramic coating for complete, long-lasting protection.",
+      "areas_heading": "Exterior Detail Service Areas",
+      "benefits_body": "A professional exterior detail protects your paint, preserves resale value, and keeps your vehicle looking its best in the harsh Arizona sun. Our studio in Scottsdale serves clients throughout Paradise Valley and Phoenix with meticulous, consistent results.",
+      "intro_heading": "Explore Exterior Detail",
+      "contact_button": "Schedule Service",
+      "contact_heading": "Book Your Exterior Detail Today",
+      "process_heading": "Our Exterior Detail Process",
+      "related_heading": "Related Detailing Services",
+      "benefits_heading": "Why Clients Choose Our Exterior Detail",
+      "service_scope_body": "Each exterior detail is tailored to your vehicle's condition, from daily drivers to exotics. We use pH-balanced soaps, dedicated wheel buckets, and plush microfiber techniques to prevent swirl marks while lifting away stubborn desert dust and road grime.",
+      "service_scope_heading": "What Our Exterior Detail Includes"
+    },
+    "excerpt": "Precision exterior detail services for daily drivers, luxury vehicles, and exotics. Serving Scottsdale, Paradise Valley, and Phoenix with showroom-level results",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Vehicle Assessment",
+          "stepNumber": 1,
+          "description": "We inspect your paint, wheels, and trim, then recommend the right exterior detail level for your vehicle and budget before any work begins."
+        },
+        {
+          "title": "Wash & Decontamination",
+          "stepNumber": 2,
+          "description": "Your vehicle receives a meticulous hand wash, wheel and tire cleaning, iron removal, and clay bar treatment to strip every bonded contaminant from the surface."
+        },
+        {
+          "title": "Finishing & Final Inspection",
+          "stepNumber": 3,
+          "description": "We dry with paint-safe microfiber, apply a gloss-enhancing sealant, dress the tires and trim, and walk you through a final inspection before pickup."
+        }
+      ],
+      "headline": "Our Exterior Detail Process"
+    },
+    "features": [
+      {
+        "title": "Hand Wash & Paint-Safe Drying",
+        "description": "A two-bucket hand wash with pH-balanced soap and plush microfiber drying that eliminates swirl marks and lifts away desert dust without marring the paint."
+      },
+      {
+        "title": "Wheels, Tires & Glass Detailing",
+        "description": "Dedicated wheel decontamination, tire dressing, and streak-free glass cleaning so every visible surface of your exterior detail looks sharp and complete."
+      },
+      {
+        "title": "Chemical & Clay Decontamination",
+        "description": "Iron remover and clay bar treatment strip bonded contaminants, brake dust, and road film, leaving paint glass-smooth and ready for protection."
+      },
+      {
+        "title": "Gloss-Enhancing Sealant Finish",
+        "description": "A hand-applied paint sealant locks in depth and gloss, adding months of hydrophobic protection against the Arizona sun between services."
+      }
+    ],
+    "overview": [
+      "Our exterior detail service restores the outside of your vehicle to a deep, glossy finish through a careful hand wash, decontamination, and paint-safe drying process. Wheels, tires, glass, and trim are all addressed with the same precision, making it ideal for daily drivers and luxury vehicles alike.",
+      "Clients across Scottsdale, Paradise Valley, and Phoenix choose our exterior detail to remove road film, brake dust, and desert grime while protecting their investment. Expect sharper reflections, smoother paint, and a finish that turns heads between visits."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/921d18de9252d9ff.png",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Exterior Detail in Scottsdale",
+        "href": "/local-services/exterior-detail-scottsdale",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detail in Paradise Valley",
+        "href": "/local-services/exterior-detail-paradise-valley",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detail in Phoenix",
+        "href": "/local-services/exterior-detail-phoenix",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/921d18de9252d9ff.png",
+  "seoMetadata": {
+    "h1": "Exterior Detail",
+    "firstH2": "Explore Exterior Detail",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/services/exterior-detail",
+        "name": "Exterior Detail",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover exterior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+        "serviceType": "exterior detail"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an exterior detail take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most exterior detail services take two to four hours depending on vehicle size and condition. Heavily soiled vehicles or larger SUVs and trucks may require additional time, which we confirm during your consultation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is included in an exterior detail?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Your exterior detail includes a hand wash, wheel and tire cleaning, iron and clay decontamination, paint-safe drying, glass cleaning, trim dressing, and a gloss-enhancing sealant for lasting protection.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare my vehicle for an exterior detail?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply remove personal items from the exterior and any roof accessories like racks or crossbars. We handle everything else, and there is no need to wash your vehicle beforehand.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book an exterior detail at Apex Finish Studio?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Request a quote through our contact page or call the studio directly. We serve Scottsdale, Paradise Valley, and Phoenix, and we will confirm your appointment time and pricing before you arrive.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover exterior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now."
+      }
+    ],
+    "metaTitle": "Exterior Detail | Apex Finish Studio Official Site |...",
+    "keywordDensity": 7.11,
+    "primaryKeyword": "exterior detail",
+    "metaDescription": "Discover exterior detail with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Request a quote now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T02:51:04.609Z"
+}

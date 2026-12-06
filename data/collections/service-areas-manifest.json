@@ -1,0 +1,38 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-06T02:58:51.940Z",
+  "posts": [
+    {
+      "id": "b865d6a1-2418-495d-ad50-bd0ffedb0b34",
+      "title": "Scottsdale, AZ",
+      "slug": "scottsdale-az",
+      "url": "/service-areas/scottsdale-az",
+      "tags": [],
+      "excerpt": "Apex Finish Studio delivers precision luxury car detailing in Scottsdale for daily drivers, luxury vehicles, and exotics. Book interior, exterior, PPF, paint co",
+      "featuredImageUrl": "/assets/cpt/095924cd60def30e.png",
+      "updatedAt": "2026-12-06T02:55:39.807Z"
+    },
+    {
+      "id": "4fdd7d5e-07f8-4189-95c4-793750284989",
+      "title": "Paradise Valley, AZ",
+      "slug": "paradise-valley-az",
+      "url": "/service-areas/paradise-valley-az",
+      "tags": [],
+      "excerpt": "Apex Finish Studio brings precision luxury car detailing to Paradise Valley drivers who expect flawless results. From ceramic coating to multi-stage paint corre",
+      "featuredImageUrl": "/assets/cpt/6d61b7891dcd3e71.png",
+      "updatedAt": "2026-12-06T02:55:45.829Z"
+    },
+    {
+      "id": "dd2fb4a8-03a5-4cbc-b101-9286d07d04b4",
+      "title": "Phoenix, AZ",
+      "slug": "phoenix-az",
+      "url": "/service-areas/phoenix-az",
+      "tags": [],
+      "excerpt": "Apex Finish Studio brings precision luxury car detailing to Phoenix drivers who expect flawless results. From daily drivers to exotics, every vehicle receives s",
+      "featuredImageUrl": "/assets/cpt/b532b13ae6b13f65.png",
+      "updatedAt": "2026-12-06T02:55:39.832Z"
+    }
+  ]
+}

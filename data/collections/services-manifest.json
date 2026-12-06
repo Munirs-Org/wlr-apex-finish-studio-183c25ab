@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "services",
+  "routePrefix": "/services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-06T02:58:51.935Z",
+  "posts": [
+    {
+      "id": "32928281-1ae0-4042-bbff-d19728176dbf",
+      "title": "Interior Detail",
+      "slug": "interior-detail",
+      "url": "/services/interior-detail",
+      "tags": [],
+      "excerpt": "Precision interior detailing that restores every surface inside your vehicle to showroom condition. Serving Scottsdale, Paradise Valley, and Phoenix with meticu",
+      "featuredImageUrl": "/assets/cpt/ace11499593e6325.png",
+      "updatedAt": "2026-12-06T02:51:18.594Z"
+    },
+    {
+      "id": "f5994ad4-0014-41b1-b1b8-d8be01bd6610",
+      "title": "Exterior Detail",
+      "slug": "exterior-detail",
+      "url": "/services/exterior-detail",
+      "tags": [],
+      "excerpt": "Precision exterior detail services for daily drivers, luxury vehicles, and exotics. Serving Scottsdale, Paradise Valley, and Phoenix with showroom-level results",
+      "featuredImageUrl": "/assets/cpt/921d18de9252d9ff.png",
+      "updatedAt": "2026-12-06T02:51:04.609Z"
+    },
+    {
+      "id": "2583ffee-e168-4b1b-95a8-a19ec933bd57",
+      "title": "Full Car Detailing",
+      "slug": "full-car-detailing",
+      "url": "/services/full-car-detailing",
+      "tags": [],
+      "excerpt": "Complete interior and exterior restoration performed to exacting standards. Apex Finish Studio brings showroom-level full car detailing to Scottsdale, Paradise ",
+      "featuredImageUrl": "/assets/cpt/975025c42912eff8.png",
+      "updatedAt": "2026-12-06T02:51:21.407Z"
+    },
+    {
+      "id": "84d4953c-91b1-44ef-8450-2b1e736830a2",
+      "title": "PPF Clear Bra",
+      "slug": "ppf-clear-bra",
+      "url": "/services/ppf-clear-bra",
+      "tags": [],
+      "excerpt": "Invisible paint protection engineered for daily drivers, luxury vehicles, and exotics. Apex Finish Studio installs premium clear bra film with flawless, edge-to",
+      "featuredImageUrl": "/assets/cpt/d39de4b2d4241497.png",
+      "updatedAt": "2026-12-06T02:52:57.207Z"
+    },
+    {
+      "id": "9a92ba49-0c42-4a23-93bd-9ade06034e4c",
+      "title": "Paint Correction",
+      "slug": "paint-correction",
+      "url": "/services/paint-correction",
+      "tags": [],
+      "excerpt": "Restore true depth and clarity to your paint with multi-stage paint correction at Apex Finish Studio. Our precision process removes swirls, scratches, and oxida",
+      "featuredImageUrl": "/assets/cpt/91cdb6cc2a48a973.png",
+      "updatedAt": "2026-12-06T02:53:26.222Z"
+    },
+    {
+      "id": "f048829d-5bfb-4f63-8b13-16d21190122a",
+      "title": "Ceramic Coating",
+      "slug": "ceramic-coating",
+      "url": "/services/ceramic-coating",
+      "tags": [],
+      "excerpt": "Professional ceramic coating engineered to lock in gloss and shield your paint from Arizona's harsh sun. Applied with precision at our Scottsdale studio for dai",
+      "featuredImageUrl": "/assets/cpt/89476b6d65a3efd6.png",
+      "updatedAt": "2026-12-06T02:53:39.985Z"
+    }
+  ]
+}
