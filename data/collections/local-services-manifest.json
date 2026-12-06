@@ -1,0 +1,242 @@
+{
+  "postTypeSlug": "local-services",
+  "routePrefix": "/local-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-06T23:30:16.312Z",
+  "posts": [
+    {
+      "id": "06c9dfe2-251a-4907-b885-74941dc4c1e3",
+      "title": "Interior Detail in Scottsdale",
+      "slug": "interior-detail-scottsdale",
+      "url": "/local-services/interior-detail-scottsdale",
+      "tags": [
+        "scottsdale",
+        "interior-detail"
+      ],
+      "excerpt": "Precision interior detailing for daily drivers, luxury vehicles, and exotics in Scottsdale. Every surface cleaned, conditioned, and protected to studio standard",
+      "featuredImageUrl": "/assets/cpt/services-interior-detail.webp",
+      "updatedAt": "2026-12-06T23:29:02.980Z"
+    },
+    {
+      "id": "8d9eaf7d-4ec2-45a6-83b3-2890559919e5",
+      "title": "Interior Detail in Paradise Valley",
+      "slug": "interior-detail-paradise-valley",
+      "url": "/local-services/interior-detail-paradise-valley",
+      "tags": [
+        "paradise-valley",
+        "interior-detail"
+      ],
+      "excerpt": "Apex Finish Studio brings meticulous interior detailing to Paradise Valley drivers who expect showroom-level results. Every cabin is cleaned, conditioned, and p",
+      "featuredImageUrl": "/assets/cpt/services-interior-detail.webp",
+      "updatedAt": "2026-12-06T23:29:07.470Z"
+    },
+    {
+      "id": "2b09efab-a901-4023-97aa-38ff4d370f07",
+      "title": "Interior Detail in Phoenix",
+      "slug": "interior-detail-phoenix",
+      "url": "/local-services/interior-detail-phoenix",
+      "tags": [
+        "phoenix",
+        "interior-detail"
+      ],
+      "excerpt": "Precision interior detail in Phoenix from Apex Finish Studio. Cabin deep cleaning, leather care, and finish protection for daily drivers, luxury vehicles, and e",
+      "featuredImageUrl": "/assets/cpt/services-interior-detail.webp",
+      "updatedAt": "2026-12-06T23:29:09.060Z"
+    },
+    {
+      "id": "42f36974-8c85-4ee8-8c73-8c0dd24fe6ad",
+      "title": "Exterior Detail in Scottsdale",
+      "slug": "exterior-detail-scottsdale",
+      "url": "/local-services/exterior-detail-scottsdale",
+      "tags": [
+        "scottsdale",
+        "exterior-detail"
+      ],
+      "excerpt": "Precision exterior detail in Scottsdale from a studio built for daily drivers, luxury vehicles, and exotics. Every finish is hand-finished to a verified standar",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+      "updatedAt": "2026-12-06T23:29:28.112Z"
+    },
+    {
+      "id": "425011fb-91d6-4cb9-bfcd-751507ec530e",
+      "title": "Exterior Detail in Paradise Valley",
+      "slug": "exterior-detail-paradise-valley",
+      "url": "/local-services/exterior-detail-paradise-valley",
+      "tags": [
+        "paradise-valley",
+        "exterior-detail"
+      ],
+      "excerpt": "Precision exterior care for Paradise Valley drivers who expect a flawless finish. Apex Finish Studio delivers hand wash, decontamination, and paint-safe protect",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+      "updatedAt": "2026-12-06T23:29:20.851Z"
+    },
+    {
+      "id": "e2299004-d4d1-4ff6-8850-0990d49c4bf2",
+      "title": "Exterior Detail in Phoenix",
+      "slug": "exterior-detail-phoenix",
+      "url": "/local-services/exterior-detail-phoenix",
+      "tags": [
+        "phoenix",
+        "exterior-detail"
+      ],
+      "excerpt": "Precision exterior detail in Phoenix for daily drivers, luxury vehicles, and exotics. Apex Finish Studio restores gloss, clarity, and protection with verified s",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+      "updatedAt": "2026-12-06T23:29:17.591Z"
+    },
+    {
+      "id": "db1227f7-16e2-4de0-bb8e-48a59205e07d",
+      "title": "Full Car Detailing in Scottsdale",
+      "slug": "full-car-detailing-scottsdale",
+      "url": "/local-services/full-car-detailing-scottsdale",
+      "tags": [
+        "scottsdale",
+        "full-car-detailing"
+      ],
+      "excerpt": "Apex Finish Studio delivers precision full car detailing for Scottsdale drivers who expect showroom results. Every interior and exterior detail is completed to ",
+      "featuredImageUrl": "/assets/cpt/services-full-car-detailing.webp",
+      "updatedAt": "2026-12-06T23:29:26.317Z"
+    },
+    {
+      "id": "dcde68f0-35c4-42e9-a693-a147e9a638a1",
+      "title": "Full Car Detailing in Paradise Valley",
+      "slug": "full-car-detailing-paradise-valley",
+      "url": "/local-services/full-car-detailing-paradise-valley",
+      "tags": [
+        "paradise-valley",
+        "full-car-detailing"
+      ],
+      "excerpt": "Apex Finish Studio brings meticulous full car detailing to Paradise Valley drivers who expect showroom results. From deep interior restoration to flawless exter",
+      "featuredImageUrl": "/assets/cpt/services-full-car-detailing.webp",
+      "updatedAt": "2026-12-06T23:29:32.690Z"
+    },
+    {
+      "id": "ec0e0ac0-8427-4682-ab41-94a1df1bdd9d",
+      "title": "Full Car Detailing in Phoenix",
+      "slug": "full-car-detailing-phoenix",
+      "url": "/local-services/full-car-detailing-phoenix",
+      "tags": [
+        "phoenix",
+        "full-car-detailing"
+      ],
+      "excerpt": "Apex Finish Studio delivers meticulous full car detailing for Phoenix drivers who expect showroom results. Every interior and exterior surface is restored with ",
+      "featuredImageUrl": "/assets/cpt/services-full-car-detailing.webp",
+      "updatedAt": "2026-12-06T23:29:49.669Z"
+    },
+    {
+      "id": "edc6cf1e-0168-4c80-bf4b-f7799191e518",
+      "title": "PPF Clear Bra in Scottsdale",
+      "slug": "ppf-clear-bra-scottsdale",
+      "url": "/local-services/ppf-clear-bra-scottsdale",
+      "tags": [
+        "scottsdale",
+        "ppf-clear-bra"
+      ],
+      "excerpt": "Precision PPF clear bra installation that shields your paint from rock chips, scratches, and Arizona sun. Scottsdale drivers trust Apex Finish Studio for flawle",
+      "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.webp",
+      "updatedAt": "2026-12-06T23:29:48.054Z"
+    },
+    {
+      "id": "7d64972b-af14-4d88-bdab-cce77ef25514",
+      "title": "PPF Clear Bra in Paradise Valley",
+      "slug": "ppf-clear-bra-paradise-valley",
+      "url": "/local-services/ppf-clear-bra-paradise-valley",
+      "tags": [
+        "paradise-valley",
+        "ppf-clear-bra"
+      ],
+      "excerpt": "Protect your paint with precision-installed PPF clear bra in Paradise Valley. Apex Finish Studio delivers flawless coverage for luxury vehicles and exotics.",
+      "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.webp",
+      "updatedAt": "2026-12-06T23:29:42.272Z"
+    },
+    {
+      "id": "9e0a42c9-0c5d-4d19-9766-5244713029d5",
+      "title": "PPF Clear Bra in Phoenix",
+      "slug": "ppf-clear-bra-phoenix",
+      "url": "/local-services/ppf-clear-bra-phoenix",
+      "tags": [
+        "phoenix",
+        "ppf-clear-bra"
+      ],
+      "excerpt": "Shield your paint from rock chips, desert sand, and Phoenix sun exposure with precision-installed PPF clear bra film. Apex Finish Studio delivers flawless cover",
+      "featuredImageUrl": "/assets/cpt/services-ppf-clear-bra.webp",
+      "updatedAt": "2026-12-06T23:29:50.563Z"
+    },
+    {
+      "id": "3e237b23-59bc-4876-93a4-e4fdce0b6ba6",
+      "title": "Paint Correction in Scottsdale",
+      "slug": "paint-correction-scottsdale",
+      "url": "/local-services/paint-correction-scottsdale",
+      "tags": [
+        "scottsdale",
+        "paint-correction"
+      ],
+      "excerpt": "Apex Finish Studio restores flawless, mirror-like finishes for Scottsdale drivers. Our multi-stage paint correction removes swirls, scratches, and oxidation wit",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-06T23:30:00.049Z"
+    },
+    {
+      "id": "7c1dc98a-c76a-491a-9310-81f26e13b93e",
+      "title": "Paint Correction in Paradise Valley",
+      "slug": "paint-correction-paradise-valley",
+      "url": "/local-services/paint-correction-paradise-valley",
+      "tags": [
+        "paradise-valley",
+        "paint-correction"
+      ],
+      "excerpt": "Apex Finish Studio restores flawless, mirror-like paint for Paradise Valley drivers. Multi-stage correction performed by hand, with precision and care.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-06T23:30:00.049Z"
+    },
+    {
+      "id": "47d26dfd-74b8-435e-b096-70d418aaebdb",
+      "title": "Paint Correction in Phoenix",
+      "slug": "paint-correction-phoenix",
+      "url": "/local-services/paint-correction-phoenix",
+      "tags": [
+        "phoenix",
+        "paint-correction"
+      ],
+      "excerpt": "Apex Finish Studio restores flawless, mirror-like paint for Phoenix drivers using multi-stage correction and precision inspection. Book your assessment today an",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-06T23:30:00.049Z"
+    },
+    {
+      "id": "04749627-1d4c-4c53-9b93-82bbc2b29df2",
+      "title": "Ceramic Coating in Scottsdale",
+      "slug": "ceramic-coating-scottsdale",
+      "url": "/local-services/ceramic-coating-scottsdale",
+      "tags": [
+        "scottsdale",
+        "ceramic-coating"
+      ],
+      "excerpt": "Apex Finish Studio delivers precision ceramic coating in Scottsdale for daily drivers, luxury vehicles, and exotics. Lock in lasting gloss and real protection a",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-06T23:30:11.526Z"
+    },
+    {
+      "id": "46cc0fdc-d932-4079-b4f8-b6ffc4a36260",
+      "title": "Ceramic Coating in Paradise Valley",
+      "slug": "ceramic-coating-paradise-valley",
+      "url": "/local-services/ceramic-coating-paradise-valley",
+      "tags": [
+        "paradise-valley",
+        "ceramic-coating"
+      ],
+      "excerpt": "Apex Finish Studio delivers precision ceramic coating for Paradise Valley drivers who expect flawless results. Protect your paint with certified products and me",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-06T23:30:13.902Z"
+    },
+    {
+      "id": "0d5042fa-73eb-4d8e-90ff-1979955b1a91",
+      "title": "Ceramic Coating in Phoenix",
+      "slug": "ceramic-coating-phoenix",
+      "url": "/local-services/ceramic-coating-phoenix",
+      "tags": [
+        "phoenix",
+        "ceramic-coating"
+      ],
+      "excerpt": "Apex Finish Studio delivers precision ceramic coating in Phoenix for daily drivers, luxury vehicles, and exotics. Lock in gloss and long-term protection with a ",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-06T23:30:08.193Z"
+    }
+  ]
+}

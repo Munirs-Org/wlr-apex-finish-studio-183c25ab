@@ -1,0 +1,201 @@
+{
+  "id": "425011fb-91d6-4cb9-bfcd-751507ec530e",
+  "title": "Exterior Detail in Paradise Valley",
+  "slug": "exterior-detail-paradise-valley",
+  "primaryKeyword": "exterior detail in paradise valley",
+  "categoryId": "897d7e2e-cc31-4770-81f1-77e764ed60d2",
+  "tags": [
+    "paradise-valley",
+    "exterior-detail"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Schedule Your Exterior Detail Today",
+      "buttonLink": "/contact?service=Exterior%20Detail%20in%20Paradise%20Valley",
+      "buttonText": "Request a Quote",
+      "description": "Call Apex Finish Studio or request a quote online to reserve your exterior detail in Paradise Valley. Dedicated client care from start to finish."
+    },
+    "faqs": [
+      {
+        "answer": "Most exterior details take two to four hours depending on vehicle size, paint condition, and the level of contamination we remove.",
+        "question": "How long does an exterior detail take?"
+      },
+      {
+        "answer": "Yes. We work by appointment so every Paradise Valley vehicle receives focused, unhurried attention. Call or use our contact page to reserve a time.",
+        "question": "Do I need an appointment?"
+      },
+      {
+        "answer": "Simply remove personal items from the exterior and any roof accessories if possible. We handle everything else, including wheels, glass, and trim.",
+        "question": "How should I prepare my vehicle?"
+      },
+      {
+        "answer": "Absolutely. Our exterior detail includes full decontamination and sealant, and we can add paint correction or ceramic coating for longer-lasting protection.",
+        "question": "Do you offer more than a basic wash?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Exterior%20Detail%20in%20Paradise%20Valley",
+      "ctaText": "Request a Quote",
+      "headline": "Exterior Detail in Paradise Valley",
+      "subheadline": "Precision exterior care for Paradise Valley drivers who expect a flawless finish. Apex Finish Studio delivers hand wash, decontamination, and paint-safe protection with dedicated client care."
+    },
+    "phone": "(480) 555-0182",
+    "slots": {
+      "ctaNote": "Prefer to talk it through? Call our studio and we will recommend the right exterior detail for your vehicle.",
+      "introBody": "From estate driveways to desert highways, Paradise Valley roads expose your paint to dust, sun, and mineral spotting. Our exterior detail in Paradise Valley removes embedded contamination and locks in a protected, high-gloss finish.",
+      "localBody": "Apex Finish Studio serves Paradise Valley clients from our nearby Scottsdale studio with verified standards, careful handling, and dedicated client care for every make, from daily drivers to exotics.",
+      "introHeading": "Exterior Detailing Built for Paradise Valley Vehicles",
+      "localHeading": "Why Paradise Valley Drivers Choose Apex Finish Studio"
+    },
+    "excerpt": "Precision exterior care for Paradise Valley drivers who expect a flawless finish. Apex Finish Studio delivers hand wash, decontamination, and paint-safe protect",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation and Inspection",
+          "stepNumber": 1,
+          "description": "Call or request a quote online. We assess your vehicle's condition and recommend the right level of exterior care."
+        },
+        {
+          "title": "Wash and Decontamination",
+          "stepNumber": 2,
+          "description": "Your vehicle receives a hand wash, wheel detail, and full chemical and clay decontamination in our controlled studio environment."
+        },
+        {
+          "title": "Protection and Final Review",
+          "stepNumber": 3,
+          "description": "We apply a protective sealant, complete a final inspection with you, and share maintenance tips to preserve the finish."
+        }
+      ],
+      "headline": "How Your Exterior Detail Works"
+    },
+    "features": [
+      {
+        "title": "Two-Bucket Hand Wash",
+        "description": "A swirl-safe, pH-balanced hand wash using the two-bucket method and plush microfiber, never automated brushes."
+      },
+      {
+        "title": "Full Decontamination",
+        "description": "Iron remover, tar dissolution, and clay bar treatment lift bonded contamination that washing alone cannot touch."
+      },
+      {
+        "title": "Protective Sealant",
+        "description": "A durable paint sealant is applied to lock in gloss and defend against UV exposure and desert dust."
+      },
+      {
+        "title": "Wheels, Tires, and Glass",
+        "description": "Wheels and wheel wells are deep cleaned, tires dressed, and glass polished for a complete exterior finish."
+      }
+    ],
+    "overview": [
+      "Our exterior detail in Paradise Valley is a complete, paint-safe treatment covering a two-bucket hand wash, wheel and tire care, iron and tar decontamination, and a protective sealant. It is built for daily drivers, luxury vehicles, and exotics that need more than a quick wash.",
+      "Paradise Valley clients choose Apex Finish Studio for meticulous standards, clear communication, and results that restore gloss and defend against desert sun, dust, and hard water. Every vehicle is inspected before and after so you know exactly what your finish receives."
+    ],
+    "serviceAreas": [
+      "Scottsdale, AZ",
+      "Paradise Valley, AZ",
+      "Phoenix, AZ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+    "imagePromptVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Exterior Detail Details",
+        "href": "/services/exterior-detail",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Paradise Valley, AZ",
+        "href": "/service-areas/paradise-valley-az",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Exterior Detail",
+      "href": "/services/exterior-detail"
+    },
+    "parentArea": {
+      "title": "Paradise Valley, AZ",
+      "href": "/service-areas/paradise-valley-az"
+    }
+  },
+  "featuredImageUrl": "/assets/cpt/services-exterior-detail.webp",
+  "seoMetadata": {
+    "h1": "Exterior Detail in Paradise Valley",
+    "firstH2": "Explore Exterior Detail In Paradise Valley",
+    "schemas": [
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app/local-services/exterior-detail-paradise-valley",
+        "name": "Exterior Detail in Paradise Valley",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Apex Finish Studio",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+          },
+          "telephone": "(480) 555-0182"
+        },
+        "description": "Discover exterior detail in paradise valley with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call today.",
+        "serviceType": "exterior detail in paradise valley"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an exterior detail take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most exterior details take two to four hours depending on vehicle size, paint condition, and the level of contamination we remove.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need an appointment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We work by appointment so every Paradise Valley vehicle receives focused, unhurried attention. Call or use our contact page to reserve a time.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare my vehicle?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply remove personal items from the exterior and any roof accessories if possible. We handle everything else, including wheels, glass, and trim.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer more than a basic wash?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Our exterior detail includes full decontamination and sealant, and we can add paint correction or ceramic coating for longer-lasting protection.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-apex-finish-studio-183c25ab.vercel.app",
+        "name": "Apex Finish Studio",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7420 E Camelback Rd, Suite 110, Scottsdale, AZ 85251"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(480) 555-0182",
+        "description": "Discover exterior detail in paradise valley with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call today."
+      }
+    ],
+    "metaTitle": "Exterior Detail In Paradise Valley by Apex - Guide |...",
+    "keywordDensity": 3.66,
+    "primaryKeyword": "exterior detail in paradise valley",
+    "metaDescription": "Discover exterior detail in paradise valley with Apex Finish Studio. Featuring verified standards and dedicated client care in Scottsdale. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-06T23:29:20.851Z"
+}
